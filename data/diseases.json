@@ -1,0 +1,135 @@
+{
+  "_disclaimer": "Advisory only. Confirm with your local KVK / plant pathology expert.",
+  "_supported_crops_note": "PlantVillage dataset supports: Tomato, Potato, Maize, Soybean. Wheat and Rice are NOT present in PlantVillage and will show a KVK consultation notice in the app.",
+  "confidence_threshold": 0.6,
+  "supported_crop_ids": ["tomato", "potato", "maize", "soybean"],
+  "unsupported_crop_ids": ["wheat", "rice"],
+  "diseases": [
+    {
+      "id": "tomato_early_blight",
+      "crop_id": "tomato",
+      "name": "Tomato Early Blight",
+      "pathogen": "Alternaria solani (Fungus)",
+      "verified": false,
+      "source": "ICAR-IIVR Disease Management Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Dark brown to black spots with concentric rings ('target board' pattern) on older leaves. Leaves turn yellow and drop prematurely.",
+      "organic_treatment": "Spray Neem seed kernel extract (NSKE 5%) or Trichoderma viride @ 5g/liter. Remove and burn infected lower leaves.",
+      "chemical_treatment": "Mancozeb 75 WP @ 2.5 g/liter of water or Chlorothalonil 75 WP @ 2 g/liter at first sign of symptoms.",
+      "prevention": "Avoid overhead watering; practice 3-year crop rotation with non-solanaceous crops; mulch soil surface.",
+      "risk_rule": {
+        "temp_min_c": 22.0,
+        "temp_max_c": 30.0,
+        "humidity_min_pct": 80,
+        "consecutive_hours": 24
+      }
+    },
+    {
+      "id": "tomato_late_blight",
+      "crop_id": "tomato",
+      "name": "Tomato Late Blight",
+      "pathogen": "Phytophthora infestans (Oomycete)",
+      "verified": false,
+      "source": "ICAR-IIVR Disease Management Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Water-soaked irregular pale green lesions on leaves rapidly turning purplish-black with white fuzzy fungal growth on leaf undersides in moist weather.",
+      "organic_treatment": "Copper hydroxide or Bordeaux mixture (1%) preventive spray. Promptly rogue out infected plants.",
+      "chemical_treatment": "Metalaxyl 8% + Mancozeb 64% WP (Ridomil MZ) @ 2.5 g/liter or Cymoxanil + Mancozeb @ 2 g/liter.",
+      "prevention": "Plant resistant hybrids, improve field drainage, space plants for optimal aeration.",
+      "risk_rule": {
+        "temp_min_c": 12.0,
+        "temp_max_c": 22.0,
+        "humidity_min_pct": 90,
+        "consecutive_hours": 36
+      }
+    },
+    {
+      "id": "tomato_bacterial_spot",
+      "crop_id": "tomato",
+      "name": "Tomato Bacterial Spot",
+      "pathogen": "Xanthomonas perforans (Bacterium)",
+      "verified": false,
+      "source": "ICAR-IIVR Disease Management Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Small, dark, greasy or water-soaked circular spots on leaves, surrounded by yellow halos. Scabby spots on fruit.",
+      "organic_treatment": "Foliar spray of Pseudomonas fluorescens @ 5 g/liter. Seed treatment with hot water (50°C for 25 mins).",
+      "chemical_treatment": "Copper oxychloride 50 WP @ 3 g/liter mixed with Streptocycline @ 100 ppm (1 g per 10 liters).",
+      "prevention": "Use certified pathogen-free seeds; avoid touching foliage when wet; eliminate solanaceous weeds.",
+      "risk_rule": {
+        "temp_min_c": 24.0,
+        "temp_max_c": 32.0,
+        "humidity_min_pct": 85,
+        "consecutive_hours": 24
+      }
+    },
+    {
+      "id": "potato_early_blight",
+      "crop_id": "potato",
+      "name": "Potato Early Blight",
+      "pathogen": "Alternaria solani (Fungus)",
+      "verified": false,
+      "source": "ICAR-CPRI Shimla Technical Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Circular to angular dark brown target-like spots with concentric ridges, initially appearing on lowest leaves.",
+      "organic_treatment": "Neem oil spray @ 3 ml/liter with agricultural adjuvant. Ensure balanced potassium fertilization to boost immunity.",
+      "chemical_treatment": "Mancozeb 75 WP @ 2.5 g/liter or Azoxystrobin 23 SC @ 1 ml/liter.",
+      "prevention": "Ensure adequate nitrogen and potassium; avoid overhead sprinkler irrigation late in the evening.",
+      "risk_rule": {
+        "temp_min_c": 22.0,
+        "temp_max_c": 28.0,
+        "humidity_min_pct": 80,
+        "consecutive_hours": 24
+      }
+    },
+    {
+      "id": "potato_late_blight",
+      "crop_id": "potato",
+      "name": "Potato Late Blight",
+      "pathogen": "Phytophthora infestans (Oomycete)",
+      "verified": false,
+      "source": "ICAR-CPRI Shimla Technical Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Rapidly spreading dark brown to black water-soaked lesions on leaf margins with white downy mildew on leaf undersides.",
+      "organic_treatment": "Preventive spray of Bordeaux mixture (1%) or Copper oxychloride (0.3%). Proper earthing up prevents tuber infection.",
+      "chemical_treatment": "Dimethomorph 50 WP @ 1 g/liter or Metalaxyl + Mancozeb @ 2.5 g/liter.",
+      "prevention": "Plant certified seed tubers, monitor weather for temperature < 20°C with high relative humidity.",
+      "risk_rule": {
+        "temp_min_c": 10.0,
+        "temp_max_c": 20.0,
+        "humidity_min_pct": 90,
+        "consecutive_hours": 36
+      }
+    },
+    {
+      "id": "maize_common_rust",
+      "crop_id": "maize",
+      "name": "Maize Common Rust",
+      "pathogen": "Puccinia sorghi (Fungus)",
+      "verified": false,
+      "source": "ICAR-IIMR Ludhiana Research Bulletins (Placeholder - verify with local KVK)",
+      "symptoms": "Golden brown to cinnamon brown powdery pustules on both upper and lower leaf surfaces, erupting as powdery spores.",
+      "organic_treatment": "Dusting of fine sulphur powder @ 20 kg/ha or foliar spray of Trichoderma harzianum @ 5 g/liter.",
+      "chemical_treatment": "Mancozeb 75 WP @ 2.5 g/liter or Propiconazole 25 EC @ 1 ml/liter.",
+      "prevention": "Use resistant maize hybrids and avoid planting late in the season.",
+      "risk_rule": {
+        "temp_min_c": 16.0,
+        "temp_max_c": 25.0,
+        "humidity_min_pct": 85,
+        "consecutive_hours": 30
+      }
+    },
+    {
+      "id": "soybean_bacterial_blight",
+      "crop_id": "soybean",
+      "name": "Soybean Bacterial Blight",
+      "pathogen": "Pseudomonas savastanoi pv. glycinea",
+      "verified": false,
+      "source": "ICAR-IISR Indore Disease Compendium (Placeholder - verify with local KVK)",
+      "symptoms": "Small, angular yellow-to-brown spots with water-soaked centers and translucent yellow halos. Center spots drop out, giving a tattered leaf look.",
+      "organic_treatment": "Foliar bio-agent Pseudomonas fluorescens @ 5 g/liter; crop rotation with non-legume crops.",
+      "chemical_treatment": "Copper oxychloride 50 WP @ 2.5 g/liter + Streptocycline @ 100 ppm.",
+      "prevention": "Do not cultivate or move through fields when foliage is wet; avoid saving seed from infected fields.",
+      "risk_rule": {
+        "temp_min_c": 20.0,
+        "temp_max_c": 28.0,
+        "humidity_min_pct": 80,
+        "consecutive_hours": 24
+      }
+    }
+  ]
+}

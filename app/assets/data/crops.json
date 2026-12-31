@@ -1,0 +1,550 @@
+{
+  "_disclaimer": "Advisory only. Confirm with your local KVK / soil testing lab.",
+  "crops": [
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "hindi_name": "गेहूं",
+      "marathi_name": "गहू",
+      "verified": false,
+      "source": "ICAR-IIWBR Karnal Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["rabi"],
+      "optimum_ranges": {
+        "ph": [6.0, 7.5],
+        "n_kg_ha": [100, 150],
+        "p_kg_ha": [40, 60],
+        "k_kg_ha": [30, 50],
+        "temperature_c": [15.0, 25.0],
+        "rainfall_mm": [350, 650]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 120,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 50,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "Half of Nitrogen and full Phosphorus & Potash at sowing."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 21,
+          "n_percent": 25,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Crown Root Initiation (CRI)",
+          "description": "First top dressing with Urea at first irrigation."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 45,
+          "n_percent": 25,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Tillering to Jointing",
+          "description": "Second top dressing with Urea before jointing stage."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "sowing_germination",
+          "name": "Sowing & Germination",
+          "start_day": 0,
+          "end_day": 15,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "cri",
+          "name": "Crown Root Initiation (CRI)",
+          "start_day": 16,
+          "end_day": 30,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.7,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "tillering",
+          "name": "Tillering & Jointing",
+          "start_day": 31,
+          "end_day": 60,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.9
+        },
+        {
+          "stage_id": "flowering_milking",
+          "name": "Flowering & Milking",
+          "start_day": 61,
+          "end_day": 95,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "grain_filling_maturity",
+          "name": "Grain Filling & Maturity",
+          "start_day": 96,
+          "end_day": 130,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "wheat_rust",
+          "name": "Yellow / Brown Rust",
+          "temp_c_range": [10.0, 20.0],
+          "humidity_min_pct": 80,
+          "consecutive_hours": 36,
+          "warning": "Cool temperatures and high humidity favor Stripe/Brown Rust. Inspect lower leaves."
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Rice (Paddy)",
+      "hindi_name": "धान",
+      "marathi_name": "भात",
+      "verified": false,
+      "source": "ICAR-NRRI Cuttack Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["kharif"],
+      "optimum_ranges": {
+        "ph": [5.5, 7.0],
+        "n_kg_ha": [80, 120],
+        "p_kg_ha": [40, 60],
+        "k_kg_ha": [40, 60],
+        "temperature_c": [22.0, 32.0],
+        "rainfall_mm": [1000, 2500]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 50,
+        "k2o": 50
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "1/3 Nitrogen, full Phosphorus and half Potash at transplanting."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 25,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Tillering",
+          "description": "1/3 Nitrogen top dress at active tillering."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 50,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Panicle Initiation",
+          "description": "Remaining 1/3 Nitrogen and remaining half Potash at panicle initiation."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "seedling_nursery",
+          "name": "Seedling & Nursery",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 50,
+          "kc_factor": 0.5
+        },
+        {
+          "stage_id": "transplanting_tillering",
+          "name": "Transplanting & Tillering",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 60,
+          "kc_factor": 1.05
+        },
+        {
+          "stage_id": "panicle_flowering",
+          "name": "Panicle Initiation & Flowering",
+          "start_day": 61,
+          "end_day": 95,
+          "soil_moisture_min_pct": 65,
+          "kc_factor": 1.2,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "ripening",
+          "name": "Grain Ripening",
+          "start_day": 96,
+          "end_day": 125,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.7
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "rice_blast",
+          "name": "Rice Blast",
+          "temp_c_range": [20.0, 28.0],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 48,
+          "warning": "High humidity and moderate temps promote Rice Blast. Avoid excess Nitrogen application."
+        }
+      ]
+    },
+    {
+      "id": "maize",
+      "name": "Maize (Corn)",
+      "hindi_name": "मक्का",
+      "marathi_name": "मका",
+      "verified": false,
+      "source": "ICAR-IIMR Ludhiana Guidelines (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["kharif", "rabi"],
+      "optimum_ranges": {
+        "ph": [5.8, 7.2],
+        "n_kg_ha": [100, 150],
+        "p_kg_ha": [40, 60],
+        "k_kg_ha": [40, 60],
+        "temperature_c": [18.0, 30.0],
+        "rainfall_mm": [500, 900]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 120,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "1/3 Nitrogen, full Phosphorus and Potash at sowing."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Knee-High Stage",
+          "description": "1/3 Nitrogen at knee-high stage."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 55,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Tasseling & Silking",
+          "description": "1/3 Nitrogen before tasseling."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "seedling",
+          "name": "Emergence & Seedling",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "knee_high",
+          "name": "Knee-High Vegetative",
+          "start_day": 21,
+          "end_day": 45,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.8
+        },
+        {
+          "stage_id": "tasseling_silking",
+          "name": "Tasseling & Silking",
+          "start_day": 46,
+          "end_day": 75,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "grain_maturation",
+          "name": "Dough & Maturity",
+          "start_day": 76,
+          "end_day": 105,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "maize_leaf_blight",
+          "name": "Turcicum Leaf Blight",
+          "temp_c_range": [22.0, 30.0],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 36,
+          "warning": "Warm wet weather triggers leaf blight. Check lower leaves for spindle-shaped lesions."
+        }
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "hindi_name": "टमाटर",
+      "marathi_name": "टोमॅटो",
+      "verified": false,
+      "source": "ICAR-IIVR Varanasi Vegetable Handbook (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["kharif", "rabi", "zaid"],
+      "optimum_ranges": {
+        "ph": [6.0, 7.0],
+        "n_kg_ha": [100, 150],
+        "p_kg_ha": [50, 80],
+        "k_kg_ha": [50, 100],
+        "temperature_c": [18.0, 28.0],
+        "rainfall_mm": [400, 700]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 60,
+        "k2o": 60
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 30,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "30% N, full P, and 50% K as basal dose at bed preparation."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 35,
+          "p_percent": 0,
+          "k_percent": 25,
+          "stage": "Vegetative & Flowering",
+          "description": "Top dress at first flowering."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 35,
+          "p_percent": 0,
+          "k_percent": 25,
+          "stage": "Fruit Development",
+          "description": "Final top dress during fruit expansion."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "nursery_transplant",
+          "name": "Transplanting & Establishment",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative_flowering",
+          "name": "Vegetative & Early Flowering",
+          "start_day": 21,
+          "end_day": 50,
+          "soil_moisture_min_pct": 42,
+          "kc_factor": 0.8
+        },
+        {
+          "stage_id": "fruit_setting_yield",
+          "name": "Fruit Setting & Expansion",
+          "start_day": 51,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "harvesting",
+          "name": "Ripening & Harvest Picking",
+          "start_day": 91,
+          "end_day": 130,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.8
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "tomato_early_blight",
+          "name": "Early Blight (Alternaria)",
+          "temp_c_range": [24.0, 30.0],
+          "humidity_min_pct": 80,
+          "consecutive_hours": 24,
+          "warning": "Warm humid conditions favor Early Blight. Check for concentric ring target spots on leaves."
+        },
+        {
+          "disease_id": "tomato_late_blight",
+          "name": "Late Blight (Phytophthora)",
+          "temp_c_range": [15.0, 22.0],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 36,
+          "warning": "Cool wet conditions favor destructive Late Blight. Ensure good drainage and spray preventive fungicide."
+        }
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "hindi_name": "आलू",
+      "marathi_name": "बटाटा",
+      "verified": false,
+      "source": "ICAR-CPRI Shimla Guidelines (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["rabi"],
+      "optimum_ranges": {
+        "ph": [5.2, 6.5],
+        "n_kg_ha": [120, 180],
+        "p_kg_ha": [60, 100],
+        "k_kg_ha": [80, 120],
+        "temperature_c": [15.0, 22.0],
+        "rainfall_mm": [350, 550]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 150,
+        "p2o5": 80,
+        "k2o": 100
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 50,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "50% Nitrogen, full P and K during furrow opening."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 50,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Earthing-Up",
+          "description": "Remaining 50% Nitrogen applied during earthing up."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "sprouting_emergence",
+          "name": "Sprouting & Emergence",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "vegetative_stolon",
+          "name": "Vegetative & Stolon Formation",
+          "start_day": 21,
+          "end_day": 45,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.75
+        },
+        {
+          "stage_id": "tuber_bulking",
+          "name": "Tuber Initiation & Bulking",
+          "start_day": 46,
+          "end_day": 85,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity_skin_set",
+          "name": "Maturity & Dehaulming",
+          "start_day": 86,
+          "end_day": 105,
+          "soil_moisture_min_pct": 25,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "potato_late_blight",
+          "name": "Potato Late Blight",
+          "temp_c_range": [12.0, 20.0],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 36,
+          "warning": "Critical Late Blight warning! High humidity with cool nights. Immediate preventive spray advised."
+        }
+      ]
+    },
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "hindi_name": "सोयाबीन",
+      "marathi_name": "सोयाबीन",
+      "verified": false,
+      "source": "ICAR-IISR Indore Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": ["kharif"],
+      "optimum_ranges": {
+        "ph": [6.0, 7.5],
+        "n_kg_ha": [20, 40],
+        "p_kg_ha": [50, 80],
+        "k_kg_ha": [30, 60],
+        "temperature_c": [20.0, 30.0],
+        "rainfall_mm": [600, 950]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 30,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 100,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "Starter N (30 kg/ha) with full P and K at sowing. Rhizobium inoculation supplies subsequent N."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "germination_seedling",
+          "name": "Germination & Emergence",
+          "start_day": 0,
+          "end_day": 18,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.35
+        },
+        {
+          "stage_id": "vegetative_branching",
+          "name": "Vegetative Branching",
+          "start_day": 19,
+          "end_day": 40,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.7
+        },
+        {
+          "stage_id": "flowering_pod_initiation",
+          "name": "Flowering & Pod Initiation",
+          "start_day": 41,
+          "end_day": 70,
+          "soil_moisture_min_pct": 42,
+          "kc_factor": 1.1,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "pod_filling_maturity",
+          "name": "Pod Filling & Maturity",
+          "start_day": 71,
+          "end_day": 95,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "soybean_rust",
+          "name": "Soybean Asian Rust",
+          "temp_c_range": [18.0, 26.0],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 36,
+          "warning": "Cloudy wet conditions promote soybean rust. Check undersides of mature leaves."
+        }
+      ]
+    }
+  ]
+}

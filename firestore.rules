@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if the user is authenticated and matches the resource owner
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    // User profile document
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+
+      // Subcollection: Plots
+      match /plots/{plotId} {
+        allow read, write: if isOwner(userId);
+
+        // Subcollection: Soil Readings (Manual, Sensor, Estimate)
+        match /soilReadings/{readingId} {
+          allow read, write: if isOwner(userId);
+        }
+
+        // Subcollection: Seasons / Cultivations
+        match /seasons/{seasonId} {
+          allow read, write: if isOwner(userId);
+
+          // Subcollection: Tasks & Calendar Reminders
+          match /tasks/{taskId} {
+            allow read, write: if isOwner(userId);
+          }
+        }
+
+        // Subcollection: Farmer Activity Logs & Photos
+        match /logs/{logId} {
+          allow read, write: if isOwner(userId);
+        }
+      }
+    }
+
+    // Default deny for all other collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

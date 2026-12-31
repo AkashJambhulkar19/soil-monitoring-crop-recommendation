@@ -1,0 +1,67 @@
+{
+  "_disclaimer": "Advisory only. Confirm with your local KVK / irrigation engineer.",
+  "core_principles": [
+    "Do not store one universal optimal soil-moisture percentage for each crop. The same volumetric water content (VWC %) can represent saturated wet soil in sand and bone-dry soil in clay.",
+    "Available Water Fraction (FAW) determines actual plant accessibility: FAW = (VWC - PWP) / (FC - PWP).",
+    "Seasonal water requirement is an indicative crop water-use range in mm/season, not a direct single-event irrigation dose.",
+    "1 mm water over 1 hectare = 10,000 litres. 1 mm over 1 acre ≈ 4,047 litres."
+  ],
+  "soil_textures": {
+    "sand": {
+      "name": "Sand",
+      "description": "Very coarse, rapid drainage, low water holding capacity",
+      "field_capacity_pct": 10.0,
+      "permanent_wilting_point_pct": 5.0,
+      "available_water_capacity_pct": 5.0,
+      "typical_infiltration_rate_mm_hr": 30.0
+    },
+    "sandy_loam": {
+      "name": "Sandy Loam",
+      "description": "Moderately coarse, good aeration, fair water retention",
+      "field_capacity_pct": 18.0,
+      "permanent_wilting_point_pct": 8.0,
+      "available_water_capacity_pct": 10.0,
+      "typical_infiltration_rate_mm_hr": 20.0
+    },
+    "loam": {
+      "name": "Loam",
+      "description": "Ideal agricultural soil, balanced drainage and water holding",
+      "field_capacity_pct": 28.0,
+      "permanent_wilting_point_pct": 14.0,
+      "available_water_capacity_pct": 14.0,
+      "typical_infiltration_rate_mm_hr": 13.0
+    },
+    "silt_loam": {
+      "name": "Silt Loam",
+      "description": "Fine textured, smooth feel, high available water capacity",
+      "field_capacity_pct": 31.0,
+      "permanent_wilting_point_pct": 13.0,
+      "available_water_capacity_pct": 18.0,
+      "typical_infiltration_rate_mm_hr": 10.0
+    },
+    "clay_loam": {
+      "name": "Clay Loam",
+      "description": "Fine texture, substantial moisture retention, moderate drainage",
+      "field_capacity_pct": 36.0,
+      "permanent_wilting_point_pct": 22.0,
+      "available_water_capacity_pct": 14.0,
+      "typical_infiltration_rate_mm_hr": 8.0
+    },
+    "clay": {
+      "name": "Clay / Black Cotton Soil",
+      "description": "Very fine, high swelling/shrinking, high total water but tight retention",
+      "field_capacity_pct": 42.0,
+      "permanent_wilting_point_pct": 28.0,
+      "available_water_capacity_pct": 14.0,
+      "typical_infiltration_rate_mm_hr": 5.0
+    }
+  },
+  "water_unit_conversions": {
+    "1_mm_per_hectare_liters": 10000.0,
+    "1_mm_per_acre_liters": 4046.86
+  },
+  "sensor_sanity_limits": {
+    "min_plausible_vwc_pct": 2.0,
+    "max_plausible_vwc_pct": 60.0
+  }
+}

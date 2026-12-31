@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "farms": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid",
+        "plots": {
+          "$plotId": {
+            "nodes": {
+              "$nodeId": {
+                "telemetry": {
+                  ".indexOn": ["ts"]
+                },
+                "commands": {
+                  ".indexOn": ["ts", "status"]
+                },
+                "status": {
+                  ".validate": "newData.hasChildren(['last_seen', 'online'])"
+                },
+                "config": {
+                  ".validate": "newData.hasChildren(['moisture_threshold_pct'])"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

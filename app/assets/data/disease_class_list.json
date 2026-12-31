@@ -1,0 +1,29 @@
+{
+  "dataset": "PlantVillage",
+  "supported_crops": [
+    "tomato",
+    "potato",
+    "maize",
+    "soybean"
+  ],
+  "unsupported_crops": [
+    "wheat",
+    "rice"
+  ],
+  "unsupported_crops_notice": "Wheat and Rice are not available in the PlantVillage dataset. Farmers are referred to local KVK.",
+  "confidence_threshold": 0.6,
+  "classes": [
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Bacterial_spot",
+    "Tomato___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Corn___Common_rust",
+    "Corn___Northern_Leaf_Blight",
+    "Corn___healthy",
+    "Soybean___bacterial_blight",
+    "Soybean___healthy"
+  ]
+}

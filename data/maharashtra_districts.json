@@ -1,0 +1,3199 @@
+{
+  "_disclaimer": "Historical weather metrics come from Open-Meteo ERA5 Reanalysis Archive (2021-2025) for each Maharashtra district headquarters. Soil baselines and traditional crop lists are indicative regional references (verified: false) — confirm with your local KVK and soil testing lab.",
+  "state": "Maharashtra",
+  "period": "2021-2025",
+  "district_count": 34,
+  "districts": {
+    "Nashik": {
+      "division": "north_maharashtra",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "soil_type": "Medium Black & Alluvial Loam",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        6.8,
+        7.8
+      ],
+      "typical_oc_pct": 0.58,
+      "drainage": "Moderate to good",
+      "traditional_crops": [
+        "onion",
+        "tomato",
+        "pomegranate",
+        "wheat",
+        "maize",
+        "soybean",
+        "groundnut",
+        "rice"
+      ],
+      "notes": "Onion & pomegranate belt; western ghats talukas (Igatpuri/Trimbak) receive much higher rain than eastern Nashik.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1076.6,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1137.8,
+          "2022": 1135.6,
+          "2023": 646.5,
+          "2024": 1243.8,
+          "2025": 1219.2
+        },
+        "annual_temp_avg_c": 24.4,
+        "annual_temp_by_year_c": {
+          "2021": 24.1,
+          "2022": 24.1,
+          "2023": 24.4,
+          "2024": 24.8,
+          "2025": 24.6
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.2,
+            "avg_max_temp_c": 28.1,
+            "avg_min_temp_c": 21.6,
+            "avg_rainfall_mm": 998.8,
+            "avg_humidity_pct": 83.4,
+            "rainfall_by_year_mm": {
+              "2021": 963.0,
+              "2022": 1121.5,
+              "2023": 603.3,
+              "2024": 1221.3,
+              "2025": 1085.1
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 21.7,
+            "avg_max_temp_c": 28.9,
+            "avg_min_temp_c": 15.5,
+            "avg_rainfall_mm": 37.8,
+            "avg_humidity_pct": 57.3,
+            "rainfall_by_year_mm": {
+              "2022": 105.4,
+              "2023": 6.7,
+              "2024": 35.0,
+              "2025": 4.0
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 28.3,
+            "avg_max_temp_c": 35.7,
+            "avg_min_temp_c": 21.4,
+            "avg_rainfall_mm": 43.9,
+            "avg_humidity_pct": 42.7,
+            "rainfall_by_year_mm": {
+              "2021": 59.0,
+              "2022": 3.6,
+              "2023": 15.5,
+              "2024": 11.0,
+              "2025": 130.4
+            }
+          }
+        }
+      }
+    },
+    "Jalgaon": {
+      "division": "north_maharashtra",
+      "lat": 21.0077,
+      "lon": 75.5626,
+      "soil_type": "Medium-to-Deep Black Cotton Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.52,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "banana",
+        "cotton",
+        "maize",
+        "sorghum",
+        "pigeon_pea",
+        "wheat",
+        "groundnut",
+        "chickpea"
+      ],
+      "notes": "Major banana (Tapi basin), cotton, and maize district with hot summers.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1271.5,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1043.0,
+          "2022": 1410.4,
+          "2023": 1061.8,
+          "2024": 1506.8,
+          "2025": 1335.6
+        },
+        "annual_temp_avg_c": 27.2,
+        "annual_temp_by_year_c": {
+          "2021": 27.5,
+          "2022": 27.2,
+          "2023": 27.0,
+          "2024": 27.5,
+          "2025": 26.8
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.5,
+            "avg_max_temp_c": 31.9,
+            "avg_min_temp_c": 24.2,
+            "avg_rainfall_mm": 1208.8,
+            "avg_humidity_pct": 75.7,
+            "rainfall_by_year_mm": {
+              "2021": 987.9,
+              "2022": 1375.5,
+              "2023": 955.7,
+              "2024": 1482.3,
+              "2025": 1242.7
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.2,
+            "avg_max_temp_c": 30.0,
+            "avg_min_temp_c": 17.4,
+            "avg_rainfall_mm": 39.9,
+            "avg_humidity_pct": 54.6,
+            "rainfall_by_year_mm": {
+              "2022": 39.7,
+              "2023": 25.6,
+              "2024": 76.7,
+              "2025": 17.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.9,
+            "avg_max_temp_c": 39.0,
+            "avg_min_temp_c": 25.2,
+            "avg_rainfall_mm": 21.3,
+            "avg_humidity_pct": 33.1,
+            "rainfall_by_year_mm": {
+              "2021": 10.8,
+              "2022": 10.0,
+              "2023": 28.4,
+              "2024": 4.6,
+              "2025": 52.5
+            }
+          }
+        }
+      }
+    },
+    "Dhule": {
+      "division": "north_maharashtra",
+      "lat": 20.9042,
+      "lon": 74.7749,
+      "soil_type": "Medium Black Soil",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        7.1,
+        8.1
+      ],
+      "typical_oc_pct": 0.48,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "pearl_millet",
+        "sorghum",
+        "groundnut",
+        "maize",
+        "soybean",
+        "onion",
+        "chickpea"
+      ],
+      "notes": "Semi-arid Khandesh zone; drought-tolerant bajra, jowar, cotton, and groundnut perform reliably.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1122.7,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1021.8,
+          "2022": 1184.6,
+          "2023": 706.9,
+          "2024": 1628.1,
+          "2025": 1072.1
+        },
+        "annual_temp_avg_c": 27.1,
+        "annual_temp_by_year_c": {
+          "2021": 27.1,
+          "2022": 27.0,
+          "2023": 27.1,
+          "2024": 27.4,
+          "2025": 26.9
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.5,
+            "avg_max_temp_c": 31.9,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 1055.6,
+            "avg_humidity_pct": 73.6,
+            "rainfall_by_year_mm": {
+              "2021": 905.1,
+              "2022": 1162.1,
+              "2023": 619.9,
+              "2024": 1611.9,
+              "2025": 979.0
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.1,
+            "avg_max_temp_c": 29.7,
+            "avg_min_temp_c": 17.1,
+            "avg_rainfall_mm": 46.5,
+            "avg_humidity_pct": 56.1,
+            "rainfall_by_year_mm": {
+              "2022": 87.8,
+              "2023": 16.5,
+              "2024": 70.3,
+              "2025": 11.6
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.6,
+            "avg_max_temp_c": 38.7,
+            "avg_min_temp_c": 24.9,
+            "avg_rainfall_mm": 24.2,
+            "avg_humidity_pct": 32.6,
+            "rainfall_by_year_mm": {
+              "2021": 17.5,
+              "2022": 2.5,
+              "2023": 17.4,
+              "2024": 4.6,
+              "2025": 78.9
+            }
+          }
+        }
+      }
+    },
+    "Nandurbar": {
+      "division": "north_maharashtra",
+      "lat": 21.3662,
+      "lon": 74.2405,
+      "soil_type": "Shallow-to-Medium Black & Light Loam",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        6.5,
+        7.6
+      ],
+      "typical_oc_pct": 0.55,
+      "drainage": "Good",
+      "traditional_crops": [
+        "cotton",
+        "sorghum",
+        "maize",
+        "chilli",
+        "pigeon_pea",
+        "groundnut",
+        "rice",
+        "soybean"
+      ],
+      "notes": "Hilly western belts grow paddy & pulses; plains grow chilli, cotton, and maize.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 891.6,
+        "annual_rainfall_by_year_mm": {
+          "2021": 812.3,
+          "2022": 911.9,
+          "2023": 666.0,
+          "2024": 1306.9,
+          "2025": 760.7
+        },
+        "annual_temp_avg_c": 27.1,
+        "annual_temp_by_year_c": {
+          "2021": 27.0,
+          "2022": 27.0,
+          "2023": 27.3,
+          "2024": 27.4,
+          "2025": 26.9
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.2,
+            "avg_max_temp_c": 31.2,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 821.4,
+            "avg_humidity_pct": 77.7,
+            "rainfall_by_year_mm": {
+              "2021": 656.6,
+              "2022": 891.8,
+              "2023": 540.1,
+              "2024": 1294.1,
+              "2025": 724.3
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.8,
+            "avg_max_temp_c": 29.6,
+            "avg_min_temp_c": 18.9,
+            "avg_rainfall_mm": 57.2,
+            "avg_humidity_pct": 52.9,
+            "rainfall_by_year_mm": {
+              "2022": 105.8,
+              "2023": 11.9,
+              "2024": 103.6,
+              "2025": 7.7
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.3,
+            "avg_max_temp_c": 38.0,
+            "avg_min_temp_c": 25.3,
+            "avg_rainfall_mm": 19.2,
+            "avg_humidity_pct": 37.1,
+            "rainfall_by_year_mm": {
+              "2021": 33.7,
+              "2022": 5.2,
+              "2023": 20.9,
+              "2024": 4.8,
+              "2025": 31.2
+            }
+          }
+        }
+      }
+    },
+    "Pune": {
+      "division": "western_maharashtra",
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "soil_type": "Medium Black & River-Basin Loam",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        6.8,
+        7.8
+      ],
+      "typical_oc_pct": 0.6,
+      "drainage": "Good",
+      "traditional_crops": [
+        "sugarcane",
+        "onion",
+        "tomato",
+        "wheat",
+        "sorghum",
+        "groundnut",
+        "pomegranate",
+        "chickpea",
+        "rice",
+        "potato"
+      ],
+      "notes": "Western Maval/Mulshi is paddy; eastern Baramati/Shirur is semi-arid sugarcane, onion & pomegranate.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1093.3,
+        "annual_rainfall_by_year_mm": {
+          "2021": 952.8,
+          "2022": 1076.7,
+          "2023": 782.0,
+          "2024": 1413.1,
+          "2025": 1241.9
+        },
+        "annual_temp_avg_c": 25.2,
+        "annual_temp_by_year_c": {
+          "2021": 24.8,
+          "2022": 24.8,
+          "2023": 25.2,
+          "2024": 25.6,
+          "2025": 25.5
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.6,
+            "avg_max_temp_c": 28.5,
+            "avg_min_temp_c": 22.0,
+            "avg_rainfall_mm": 975.2,
+            "avg_humidity_pct": 81.6,
+            "rainfall_by_year_mm": {
+              "2021": 744.0,
+              "2022": 1066.2,
+              "2023": 701.5,
+              "2024": 1364.4,
+              "2025": 999.9
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.2,
+            "avg_max_temp_c": 30.2,
+            "avg_min_temp_c": 17.0,
+            "avg_rainfall_mm": 44.8,
+            "avg_humidity_pct": 54.5,
+            "rainfall_by_year_mm": {
+              "2022": 118.7,
+              "2023": 1.7,
+              "2024": 51.2,
+              "2025": 7.7
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 28.7,
+            "avg_max_temp_c": 36.4,
+            "avg_min_temp_c": 22.2,
+            "avg_rainfall_mm": 77.0,
+            "avg_humidity_pct": 45.8,
+            "rainfall_by_year_mm": {
+              "2021": 76.9,
+              "2022": 4.6,
+              "2023": 33.6,
+              "2024": 36.4,
+              "2025": 233.7
+            }
+          }
+        }
+      }
+    },
+    "Satara": {
+      "division": "western_maharashtra",
+      "lat": 17.6805,
+      "lon": 74.0183,
+      "soil_type": "Medium Black & Reddish Loam",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        6.2,
+        7.5
+      ],
+      "typical_oc_pct": 0.62,
+      "drainage": "Good",
+      "traditional_crops": [
+        "sugarcane",
+        "sorghum",
+        "groundnut",
+        "wheat",
+        "soybean",
+        "turmeric",
+        "rice",
+        "potato",
+        "onion"
+      ],
+      "notes": "High rainfall west (Mahabaleshwar/Patan), dry east (Man/Khatav) suited for jowar & bajra.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1040.1,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1073.1,
+          "2022": 974.5,
+          "2023": 602.0,
+          "2024": 1290.0,
+          "2025": 1260.8
+        },
+        "annual_temp_avg_c": 23.9,
+        "annual_temp_by_year_c": {
+          "2021": 23.7,
+          "2022": 23.6,
+          "2023": 24.0,
+          "2024": 24.3,
+          "2025": 23.8
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 23.7,
+            "avg_max_temp_c": 27.9,
+            "avg_min_temp_c": 20.8,
+            "avg_rainfall_mm": 896.3,
+            "avg_humidity_pct": 81.5,
+            "rainfall_by_year_mm": {
+              "2021": 863.7,
+              "2022": 949.5,
+              "2023": 535.3,
+              "2024": 1236.4,
+              "2025": 896.4
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 21.7,
+            "avg_max_temp_c": 28.8,
+            "avg_min_temp_c": 15.6,
+            "avg_rainfall_mm": 38.5,
+            "avg_humidity_pct": 61.5,
+            "rainfall_by_year_mm": {
+              "2022": 94.7,
+              "2023": 9.2,
+              "2024": 35.0,
+              "2025": 15.3
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 27.0,
+            "avg_max_temp_c": 34.9,
+            "avg_min_temp_c": 20.4,
+            "avg_rainfall_mm": 106.8,
+            "avg_humidity_pct": 53.5,
+            "rainfall_by_year_mm": {
+              "2021": 99.9,
+              "2022": 13.5,
+              "2023": 33.8,
+              "2024": 35.6,
+              "2025": 351.2
+            }
+          }
+        }
+      }
+    },
+    "Sangli": {
+      "division": "western_maharashtra",
+      "lat": 16.8524,
+      "lon": 74.5815,
+      "soil_type": "Medium-to-Deep Black Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.0,
+        8.0
+      ],
+      "typical_oc_pct": 0.55,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "sugarcane",
+        "turmeric",
+        "sorghum",
+        "soybean",
+        "groundnut",
+        "wheat",
+        "pomegranate",
+        "maize",
+        "chickpea"
+      ],
+      "notes": "Krishna valley excels in sugarcane & turmeric; eastern talukas (Jat/Atpadi) favor pomegranate & jowar.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1120.8,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1262.7,
+          "2022": 1042.3,
+          "2023": 679.8,
+          "2024": 1319.1,
+          "2025": 1300.2
+        },
+        "annual_temp_avg_c": 25.5,
+        "annual_temp_by_year_c": {
+          "2021": 25.1,
+          "2022": 25.2,
+          "2023": 26.0,
+          "2024": 26.1,
+          "2025": 25.3
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.6,
+            "avg_max_temp_c": 28.8,
+            "avg_min_temp_c": 21.7,
+            "avg_rainfall_mm": 927.4,
+            "avg_humidity_pct": 81.1,
+            "rainfall_by_year_mm": {
+              "2021": 955.3,
+              "2022": 932.7,
+              "2023": 545.1,
+              "2024": 1204.7,
+              "2025": 999.1
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 24.0,
+            "avg_max_temp_c": 30.6,
+            "avg_min_temp_c": 18.0,
+            "avg_rainfall_mm": 57.6,
+            "avg_humidity_pct": 54.4,
+            "rainfall_by_year_mm": {
+              "2022": 91.5,
+              "2023": 31.9,
+              "2024": 67.4,
+              "2025": 39.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.1,
+            "avg_max_temp_c": 36.8,
+            "avg_min_temp_c": 22.6,
+            "avg_rainfall_mm": 133.3,
+            "avg_humidity_pct": 48.9,
+            "rainfall_by_year_mm": {
+              "2021": 158.2,
+              "2022": 78.1,
+              "2023": 66.8,
+              "2024": 72.7,
+              "2025": 290.9
+            }
+          }
+        }
+      }
+    },
+    "Solapur": {
+      "division": "western_maharashtra",
+      "lat": 17.6599,
+      "lon": 75.9064,
+      "soil_type": "Shallow-to-Medium Black Calcareous Soil",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        7.4,
+        8.4
+      ],
+      "typical_oc_pct": 0.42,
+      "drainage": "Moderate to good",
+      "traditional_crops": [
+        "sorghum",
+        "pomegranate",
+        "sugarcane",
+        "chickpea",
+        "onion",
+        "wheat",
+        "maize",
+        "banana",
+        "pigeon_pea"
+      ],
+      "notes": "Classic rain-shadow region; famous for Rabi Jowar (Maldandi) and dryland pomegranate under drip.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1192.7,
+        "annual_rainfall_by_year_mm": {
+          "2021": 935.7,
+          "2022": 1126.8,
+          "2023": 762.2,
+          "2024": 1800.8,
+          "2025": 1338.2
+        },
+        "annual_temp_avg_c": 27.3,
+        "annual_temp_by_year_c": {
+          "2021": 27.0,
+          "2022": 27.2,
+          "2023": 27.8,
+          "2024": 27.7,
+          "2025": 26.9
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.1,
+            "avg_max_temp_c": 30.5,
+            "avg_min_temp_c": 22.7,
+            "avg_rainfall_mm": 1068.5,
+            "avg_humidity_pct": 75.4,
+            "rainfall_by_year_mm": {
+              "2021": 802.5,
+              "2022": 1067.8,
+              "2023": 631.2,
+              "2024": 1736.6,
+              "2025": 1104.4
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 25.4,
+            "avg_max_temp_c": 31.2,
+            "avg_min_temp_c": 19.6,
+            "avg_rainfall_mm": 48.8,
+            "avg_humidity_pct": 47.8,
+            "rainfall_by_year_mm": {
+              "2022": 75.2,
+              "2023": 25.1,
+              "2024": 69.1,
+              "2025": 26.0
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.9,
+            "avg_max_temp_c": 37.8,
+            "avg_min_temp_c": 25.7,
+            "avg_rainfall_mm": 80.9,
+            "avg_humidity_pct": 34.7,
+            "rainfall_by_year_mm": {
+              "2021": 46.7,
+              "2022": 33.3,
+              "2023": 62.1,
+              "2024": 37.6,
+              "2025": 225.0
+            }
+          }
+        }
+      }
+    },
+    "Kolhapur": {
+      "division": "western_maharashtra",
+      "lat": 16.705,
+      "lon": 74.2433,
+      "soil_type": "Fertile Alluvial & Lateritic Loam",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        5.8,
+        7.2
+      ],
+      "typical_oc_pct": 0.72,
+      "drainage": "Good",
+      "traditional_crops": [
+        "sugarcane",
+        "rice",
+        "groundnut",
+        "soybean",
+        "finger_millet",
+        "wheat",
+        "turmeric",
+        "chilli"
+      ],
+      "notes": "High rainfall western belt with fertile river valleys supporting sugarcane, paddy & groundnut.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1311.5,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1443.1,
+          "2022": 1220.6,
+          "2023": 764.6,
+          "2024": 1787.4,
+          "2025": 1342.0
+        },
+        "annual_temp_avg_c": 25.0,
+        "annual_temp_by_year_c": {
+          "2021": 24.8,
+          "2022": 24.6,
+          "2023": 25.4,
+          "2024": 25.5,
+          "2025": 24.8
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.1,
+            "avg_max_temp_c": 27.9,
+            "avg_min_temp_c": 21.7,
+            "avg_rainfall_mm": 1127.2,
+            "avg_humidity_pct": 84.6,
+            "rainfall_by_year_mm": {
+              "2021": 1115.9,
+              "2022": 1109.9,
+              "2023": 687.4,
+              "2024": 1689.0,
+              "2025": 1034.0
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.8,
+            "avg_max_temp_c": 30.3,
+            "avg_min_temp_c": 18.0,
+            "avg_rainfall_mm": 55.3,
+            "avg_humidity_pct": 57.3,
+            "rainfall_by_year_mm": {
+              "2022": 114.7,
+              "2023": 30.4,
+              "2024": 48.7,
+              "2025": 27.4
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 28.2,
+            "avg_max_temp_c": 35.8,
+            "avg_min_temp_c": 22.3,
+            "avg_rainfall_mm": 131.5,
+            "avg_humidity_pct": 55.1,
+            "rainfall_by_year_mm": {
+              "2021": 181.2,
+              "2022": 78.8,
+              "2023": 35.4,
+              "2024": 64.2,
+              "2025": 297.8
+            }
+          }
+        }
+      }
+    },
+    "Ahilyanagar": {
+      "division": "western_maharashtra",
+      "lat": 19.0948,
+      "lon": 74.748,
+      "soil_type": "Medium Black Soil",
+      "soil_texture_key": "loam",
+      "typical_ph": [
+        7.1,
+        8.2
+      ],
+      "typical_oc_pct": 0.46,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "sugarcane",
+        "onion",
+        "sorghum",
+        "pearl_millet",
+        "wheat",
+        "pomegranate",
+        "soybean",
+        "chickpea",
+        "cotton",
+        "tomato"
+      ],
+      "notes": "Home to MPKV Rahuri; canal areas grow sugarcane & wheat, rain-shadow areas favor onion, bajra & gram.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1060.4,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1096.8,
+          "2022": 1171.5,
+          "2023": 676.7,
+          "2024": 1199.7,
+          "2025": 1157.3
+        },
+        "annual_temp_avg_c": 25.1,
+        "annual_temp_by_year_c": {
+          "2021": 24.8,
+          "2022": 24.9,
+          "2023": 25.1,
+          "2024": 25.6,
+          "2025": 25.0
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.7,
+            "avg_max_temp_c": 29.0,
+            "avg_min_temp_c": 21.4,
+            "avg_rainfall_mm": 958.8,
+            "avg_humidity_pct": 78.2,
+            "rainfall_by_year_mm": {
+              "2021": 964.2,
+              "2022": 1164.7,
+              "2023": 604.2,
+              "2024": 1172.7,
+              "2025": 888.3
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.5,
+            "avg_max_temp_c": 28.9,
+            "avg_min_temp_c": 16.5,
+            "avg_rainfall_mm": 34.9,
+            "avg_humidity_pct": 53.4,
+            "rainfall_by_year_mm": {
+              "2022": 84.2,
+              "2023": 5.1,
+              "2024": 39.9,
+              "2025": 10.4
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.2,
+            "avg_max_temp_c": 36.0,
+            "avg_min_temp_c": 22.7,
+            "avg_rainfall_mm": 69.4,
+            "avg_humidity_pct": 37.6,
+            "rainfall_by_year_mm": {
+              "2021": 40.6,
+              "2022": 3.1,
+              "2023": 30.6,
+              "2024": 15.8,
+              "2025": 256.7
+            }
+          }
+        }
+      }
+    },
+    "Nagpur": {
+      "division": "vidarbha",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.0,
+        8.0
+      ],
+      "typical_oc_pct": 0.56,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "wheat",
+        "chickpea",
+        "sorghum",
+        "rice",
+        "chilli"
+      ],
+      "notes": "Balanced Vidarbha rainfall supporting cotton, soybean, tur, and rabi wheat/gram.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1533.3,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1223.0,
+          "2022": 1997.7,
+          "2023": 1391.2,
+          "2024": 1687.1,
+          "2025": 1367.5
+        },
+        "annual_temp_avg_c": 26.8,
+        "annual_temp_by_year_c": {
+          "2021": 26.5,
+          "2022": 26.6,
+          "2023": 26.6,
+          "2024": 26.9,
+          "2025": 27.3
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.4,
+            "avg_max_temp_c": 31.7,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 1435.2,
+            "avg_humidity_pct": 76.2,
+            "rainfall_by_year_mm": {
+              "2021": 1178.1,
+              "2022": 1965.9,
+              "2023": 1170.2,
+              "2024": 1563.6,
+              "2025": 1298.2
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.5,
+            "avg_max_temp_c": 29.2,
+            "avg_min_temp_c": 16.4,
+            "avg_rainfall_mm": 30.7,
+            "avg_humidity_pct": 54.3,
+            "rainfall_by_year_mm": {
+              "2022": 57.8,
+              "2023": 2.0,
+              "2024": 55.7,
+              "2025": 7.2
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.3,
+            "avg_max_temp_c": 38.3,
+            "avg_min_temp_c": 24.6,
+            "avg_rainfall_mm": 72.4,
+            "avg_humidity_pct": 35.6,
+            "rainfall_by_year_mm": {
+              "2021": 13.3,
+              "2022": 0.5,
+              "2023": 194.2,
+              "2024": 86.7,
+              "2025": 67.3
+            }
+          }
+        }
+      }
+    },
+    "Amravati": {
+      "division": "vidarbha",
+      "lat": 20.932,
+      "lon": 77.7523,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.52,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "chickpea",
+        "wheat",
+        "sorghum",
+        "green_gram",
+        "black_gram"
+      ],
+      "notes": "Major cotton-soybean-tur belt; deep clay retains moisture well for Rabi chickpea.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1194.2,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1104.3,
+          "2022": 1377.8,
+          "2023": 912.9,
+          "2024": 1363.1,
+          "2025": 1213.1
+        },
+        "annual_temp_avg_c": 26.8,
+        "annual_temp_by_year_c": {
+          "2021": 26.6,
+          "2022": 26.8,
+          "2023": 26.7,
+          "2024": 26.8,
+          "2025": 27.1
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.1,
+            "avg_max_temp_c": 31.3,
+            "avg_min_temp_c": 23.8,
+            "avg_rainfall_mm": 1107.5,
+            "avg_humidity_pct": 76.3,
+            "rainfall_by_year_mm": {
+              "2021": 1065.6,
+              "2022": 1349.2,
+              "2023": 738.5,
+              "2024": 1303.8,
+              "2025": 1080.5
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.1,
+            "avg_max_temp_c": 29.5,
+            "avg_min_temp_c": 17.4,
+            "avg_rainfall_mm": 39.9,
+            "avg_humidity_pct": 52.8,
+            "rainfall_by_year_mm": {
+              "2022": 47.2,
+              "2023": 5.8,
+              "2024": 93.0,
+              "2025": 13.6
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.2,
+            "avg_max_temp_c": 37.9,
+            "avg_min_temp_c": 24.5,
+            "avg_rainfall_mm": 53.1,
+            "avg_humidity_pct": 34.6,
+            "rainfall_by_year_mm": {
+              "2021": 9.0,
+              "2022": 2.0,
+              "2023": 97.7,
+              "2024": 28.9,
+              "2025": 127.8
+            }
+          }
+        }
+      }
+    },
+    "Akola": {
+      "division": "vidarbha",
+      "lat": 20.7002,
+      "lon": 77.0082,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.3,
+        8.3
+      ],
+      "typical_oc_pct": 0.48,
+      "drainage": "Slow",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "chickpea",
+        "green_gram",
+        "black_gram",
+        "sorghum",
+        "wheat"
+      ],
+      "notes": "Home to Dr. PDKV Akola; classic Kharif pulse/oilseed and cotton zone.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1201.5,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1065.8,
+          "2022": 1314.7,
+          "2023": 913.7,
+          "2024": 1480.3,
+          "2025": 1232.9
+        },
+        "annual_temp_avg_c": 26.7,
+        "annual_temp_by_year_c": {
+          "2021": 26.7,
+          "2022": 26.7,
+          "2023": 26.4,
+          "2024": 26.8,
+          "2025": 26.7
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.3,
+            "avg_max_temp_c": 31.7,
+            "avg_min_temp_c": 23.9,
+            "avg_rainfall_mm": 1120.7,
+            "avg_humidity_pct": 75.2,
+            "rainfall_by_year_mm": {
+              "2021": 1017.0,
+              "2022": 1295.2,
+              "2023": 717.7,
+              "2024": 1426.1,
+              "2025": 1147.3
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.4,
+            "avg_max_temp_c": 29.4,
+            "avg_min_temp_c": 16.2,
+            "avg_rainfall_mm": 51.6,
+            "avg_humidity_pct": 58.5,
+            "rainfall_by_year_mm": {
+              "2022": 38.6,
+              "2023": 8.1,
+              "2024": 148.2,
+              "2025": 11.5
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.2,
+            "avg_max_temp_c": 38.2,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 36.4,
+            "avg_humidity_pct": 34.6,
+            "rainfall_by_year_mm": {
+              "2021": 13.7,
+              "2022": 1.6,
+              "2023": 61.0,
+              "2024": 28.1,
+              "2025": 77.4
+            }
+          }
+        }
+      }
+    },
+    "Buldhana": {
+      "division": "vidarbha",
+      "lat": 20.5292,
+      "lon": 76.1842,
+      "soil_type": "Medium-to-Deep Black Cotton Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.48,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "maize",
+        "pigeon_pea",
+        "chickpea",
+        "wheat",
+        "onion",
+        "green_gram"
+      ],
+      "notes": "Transitional Vidarbha-Marathwada belt suited to soybean, cotton, maize & chickpea.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1110.6,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1093.4,
+          "2022": 1125.8,
+          "2023": 924.2,
+          "2024": 1354.1,
+          "2025": 1055.7
+        },
+        "annual_temp_avg_c": 25.0,
+        "annual_temp_by_year_c": {
+          "2021": 25.1,
+          "2022": 25.1,
+          "2023": 24.9,
+          "2024": 25.1,
+          "2025": 24.7
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 25.1,
+            "avg_max_temp_c": 29.1,
+            "avg_min_temp_c": 22.1,
+            "avg_rainfall_mm": 1004.6,
+            "avg_humidity_pct": 77.0,
+            "rainfall_by_year_mm": {
+              "2021": 1008.9,
+              "2022": 1091.9,
+              "2023": 749.7,
+              "2024": 1292.8,
+              "2025": 879.9
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 21.4,
+            "avg_max_temp_c": 27.4,
+            "avg_min_temp_c": 16.3,
+            "avg_rainfall_mm": 47.6,
+            "avg_humidity_pct": 55.4,
+            "rainfall_by_year_mm": {
+              "2022": 57.0,
+              "2023": 23.8,
+              "2024": 99.0,
+              "2025": 10.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.3,
+            "avg_max_temp_c": 35.4,
+            "avg_min_temp_c": 23.5,
+            "avg_rainfall_mm": 61.1,
+            "avg_humidity_pct": 34.6,
+            "rainfall_by_year_mm": {
+              "2021": 12.3,
+              "2022": 9.1,
+              "2023": 91.1,
+              "2024": 29.7,
+              "2025": 163.4
+            }
+          }
+        }
+      }
+    },
+    "Wardha": {
+      "division": "vidarbha",
+      "lat": 20.7453,
+      "lon": 78.6022,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.2,
+        8.1
+      ],
+      "typical_oc_pct": 0.54,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "wheat",
+        "chickpea",
+        "sorghum",
+        "turmeric"
+      ],
+      "notes": "Strong Kharif cotton-soybean-tur intercropping zone.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1419.7,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1132.5,
+          "2022": 1922.4,
+          "2023": 1194.9,
+          "2024": 1463.3,
+          "2025": 1385.3
+        },
+        "annual_temp_avg_c": 26.8,
+        "annual_temp_by_year_c": {
+          "2021": 26.8,
+          "2022": 27.0,
+          "2023": 26.7,
+          "2024": 26.9,
+          "2025": 26.8
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.5,
+            "avg_max_temp_c": 31.7,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 1320.4,
+            "avg_humidity_pct": 75.6,
+            "rainfall_by_year_mm": {
+              "2021": 1074.2,
+              "2022": 1897.7,
+              "2023": 991.6,
+              "2024": 1348.6,
+              "2025": 1289.7
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.6,
+            "avg_max_temp_c": 29.3,
+            "avg_min_temp_c": 16.7,
+            "avg_rainfall_mm": 44.2,
+            "avg_humidity_pct": 55.6,
+            "rainfall_by_year_mm": {
+              "2022": 61.9,
+              "2023": 3.1,
+              "2024": 105.8,
+              "2025": 6.1
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.3,
+            "avg_max_temp_c": 38.3,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 62.8,
+            "avg_humidity_pct": 36.1,
+            "rainfall_by_year_mm": {
+              "2021": 8.9,
+              "2022": 7.6,
+              "2023": 137.2,
+              "2024": 68.2,
+              "2025": 91.9
+            }
+          }
+        }
+      }
+    },
+    "Yavatmal": {
+      "division": "vidarbha",
+      "lat": 20.3888,
+      "lon": 78.1204,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.1,
+        8.1
+      ],
+      "typical_oc_pct": 0.5,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "chickpea",
+        "sorghum",
+        "wheat",
+        "turmeric"
+      ],
+      "notes": "One of Maharashtra's largest rainfed cotton & pigeon pea districts.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1315.3,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1141.1,
+          "2022": 1587.3,
+          "2023": 1040.6,
+          "2024": 1406.0,
+          "2025": 1401.7
+        },
+        "annual_temp_avg_c": 26.0,
+        "annual_temp_by_year_c": {
+          "2021": 26.1,
+          "2022": 26.1,
+          "2023": 26.0,
+          "2024": 26.1,
+          "2025": 25.9
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.4,
+            "avg_max_temp_c": 30.4,
+            "avg_min_temp_c": 23.3,
+            "avg_rainfall_mm": 1196.9,
+            "avg_humidity_pct": 76.3,
+            "rainfall_by_year_mm": {
+              "2021": 1115.1,
+              "2022": 1559.1,
+              "2023": 824.4,
+              "2024": 1290.2,
+              "2025": 1195.8
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.1,
+            "avg_max_temp_c": 28.1,
+            "avg_min_temp_c": 16.6,
+            "avg_rainfall_mm": 39.7,
+            "avg_humidity_pct": 55.5,
+            "rainfall_by_year_mm": {
+              "2022": 38.0,
+              "2023": 5.7,
+              "2024": 107.0,
+              "2025": 8.1
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.5,
+            "avg_max_temp_c": 36.9,
+            "avg_min_temp_c": 24.3,
+            "avg_rainfall_mm": 85.3,
+            "avg_humidity_pct": 35.7,
+            "rainfall_by_year_mm": {
+              "2021": 5.7,
+              "2022": 0.4,
+              "2023": 144.5,
+              "2024": 73.4,
+              "2025": 202.3
+            }
+          }
+        }
+      }
+    },
+    "Washim": {
+      "division": "vidarbha",
+      "lat": 20.1114,
+      "lon": 77.131,
+      "soil_type": "Medium-to-Deep Black Soil",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.1,
+        8.1
+      ],
+      "typical_oc_pct": 0.52,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "soybean",
+        "cotton",
+        "pigeon_pea",
+        "chickpea",
+        "wheat",
+        "green_gram",
+        "black_gram",
+        "turmeric"
+      ],
+      "notes": "Major soybean-chickpea rotation belt with increasing turmeric cultivation.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1176.4,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1027.9,
+          "2022": 1248.6,
+          "2023": 875.1,
+          "2024": 1488.1,
+          "2025": 1242.5
+        },
+        "annual_temp_avg_c": 25.7,
+        "annual_temp_by_year_c": {
+          "2021": 25.7,
+          "2022": 25.8,
+          "2023": 25.6,
+          "2024": 26.0,
+          "2025": 25.7
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 25.7,
+            "avg_max_temp_c": 29.7,
+            "avg_min_temp_c": 22.6,
+            "avg_rainfall_mm": 1082.7,
+            "avg_humidity_pct": 77.3,
+            "rainfall_by_year_mm": {
+              "2021": 989.5,
+              "2022": 1220.2,
+              "2023": 691.7,
+              "2024": 1409.3,
+              "2025": 1102.9
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.3,
+            "avg_max_temp_c": 28.6,
+            "avg_min_temp_c": 16.8,
+            "avg_rainfall_mm": 40.9,
+            "avg_humidity_pct": 53.7,
+            "rainfall_by_year_mm": {
+              "2022": 41.7,
+              "2023": 14.2,
+              "2024": 93.7,
+              "2025": 13.9
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.3,
+            "avg_max_temp_c": 36.8,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 58.9,
+            "avg_humidity_pct": 33.7,
+            "rainfall_by_year_mm": {
+              "2021": 5.7,
+              "2022": 3.5,
+              "2023": 101.4,
+              "2024": 51.5,
+              "2025": 132.5
+            }
+          }
+        }
+      }
+    },
+    "Chandrapur": {
+      "division": "vidarbha",
+      "lat": 19.9615,
+      "lon": 79.2961,
+      "soil_type": "Deep Black & Mixed Red-Black Soil",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        6.6,
+        7.8
+      ],
+      "typical_oc_pct": 0.58,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "rice",
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "wheat",
+        "chickpea",
+        "chilli"
+      ],
+      "notes": "Higher monsoon rain supports paddy in east and cotton/soybean in west.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1470.1,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1010.0,
+          "2022": 1777.8,
+          "2023": 1450.7,
+          "2024": 1807.6,
+          "2025": 1304.5
+        },
+        "annual_temp_avg_c": 27.4,
+        "annual_temp_by_year_c": {
+          "2021": 27.3,
+          "2022": 27.2,
+          "2023": 27.4,
+          "2024": 27.8,
+          "2025": 27.1
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.8,
+            "avg_max_temp_c": 32.0,
+            "avg_min_temp_c": 24.5,
+            "avg_rainfall_mm": 1371.5,
+            "avg_humidity_pct": 76.8,
+            "rainfall_by_year_mm": {
+              "2021": 963.5,
+              "2022": 1719.0,
+              "2023": 1279.8,
+              "2024": 1692.9,
+              "2025": 1202.4
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.4,
+            "avg_max_temp_c": 30.3,
+            "avg_min_temp_c": 17.3,
+            "avg_rainfall_mm": 38.6,
+            "avg_humidity_pct": 57.3,
+            "rainfall_by_year_mm": {
+              "2022": 71.3,
+              "2023": 11.7,
+              "2024": 65.1,
+              "2025": 6.2
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.9,
+            "avg_max_temp_c": 38.9,
+            "avg_min_temp_c": 25.3,
+            "avg_rainfall_mm": 66.7,
+            "avg_humidity_pct": 39.0,
+            "rainfall_by_year_mm": {
+              "2021": 8.6,
+              "2022": 12.3,
+              "2023": 119.7,
+              "2024": 94.1,
+              "2025": 98.9
+            }
+          }
+        }
+      }
+    },
+    "Bhandara": {
+      "division": "vidarbha",
+      "lat": 21.1702,
+      "lon": 79.6489,
+      "soil_type": "Alluvial & Clay-Loam Paddy Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        6.2,
+        7.4
+      ],
+      "typical_oc_pct": 0.64,
+      "drainage": "Slow",
+      "traditional_crops": [
+        "rice",
+        "wheat",
+        "chickpea",
+        "pigeon_pea",
+        "chilli",
+        "soybean"
+      ],
+      "notes": "Eastern Vidarbha 'Rice Bowl' with high monsoon rainfall and lake irrigation.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1610.8,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1310.2,
+          "2022": 1875.0,
+          "2023": 1543.9,
+          "2024": 1725.1,
+          "2025": 1599.8
+        },
+        "annual_temp_avg_c": 26.5,
+        "annual_temp_by_year_c": {
+          "2021": 26.5,
+          "2022": 26.6,
+          "2023": 26.5,
+          "2024": 26.6,
+          "2025": 26.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.5,
+            "avg_max_temp_c": 31.8,
+            "avg_min_temp_c": 24.3,
+            "avg_rainfall_mm": 1521.6,
+            "avg_humidity_pct": 77.7,
+            "rainfall_by_year_mm": {
+              "2021": 1244.2,
+              "2022": 1830.2,
+              "2023": 1392.0,
+              "2024": 1621.1,
+              "2025": 1520.6
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.0,
+            "avg_max_temp_c": 28.9,
+            "avg_min_temp_c": 16.1,
+            "avg_rainfall_mm": 45.2,
+            "avg_humidity_pct": 57.8,
+            "rainfall_by_year_mm": {
+              "2022": 78.1,
+              "2023": 11.9,
+              "2024": 84.7,
+              "2025": 6.0
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.8,
+            "avg_max_temp_c": 38.0,
+            "avg_min_temp_c": 24.0,
+            "avg_rainfall_mm": 51.8,
+            "avg_humidity_pct": 39.2,
+            "rainfall_by_year_mm": {
+              "2021": 13.2,
+              "2022": 4.6,
+              "2023": 123.8,
+              "2024": 39.8,
+              "2025": 77.5
+            }
+          }
+        }
+      }
+    },
+    "Gondia": {
+      "division": "vidarbha",
+      "lat": 21.4624,
+      "lon": 80.1961,
+      "soil_type": "Clay-Loam & Silty Paddy Soil",
+      "soil_texture_key": "silt_loam",
+      "typical_ph": [
+        6.0,
+        7.2
+      ],
+      "typical_oc_pct": 0.66,
+      "drainage": "Slow",
+      "traditional_crops": [
+        "rice",
+        "wheat",
+        "chickpea",
+        "black_gram",
+        "chilli",
+        "pigeon_pea"
+      ],
+      "notes": "Major paddy district receiving abundant monsoon rainfall.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1709.3,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1357.7,
+          "2022": 1685.4,
+          "2023": 1839.3,
+          "2024": 1888.9,
+          "2025": 1775.4
+        },
+        "annual_temp_avg_c": 26.0,
+        "annual_temp_by_year_c": {
+          "2021": 25.9,
+          "2022": 25.9,
+          "2023": 26.2,
+          "2024": 26.2,
+          "2025": 26.0
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.2,
+            "avg_max_temp_c": 31.5,
+            "avg_min_temp_c": 23.8,
+            "avg_rainfall_mm": 1601.8,
+            "avg_humidity_pct": 78.6,
+            "rainfall_by_year_mm": {
+              "2021": 1268.8,
+              "2022": 1650.8,
+              "2023": 1694.7,
+              "2024": 1688.3,
+              "2025": 1706.4
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 21.6,
+            "avg_max_temp_c": 28.6,
+            "avg_min_temp_c": 15.2,
+            "avg_rainfall_mm": 52.2,
+            "avg_humidity_pct": 57.4,
+            "rainfall_by_year_mm": {
+              "2022": 74.0,
+              "2023": 1.6,
+              "2024": 128.2,
+              "2025": 5.1
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.0,
+            "avg_max_temp_c": 36.9,
+            "avg_min_temp_c": 23.3,
+            "avg_rainfall_mm": 61.5,
+            "avg_humidity_pct": 41.6,
+            "rainfall_by_year_mm": {
+              "2021": 27.9,
+              "2022": 4.7,
+              "2023": 100.6,
+              "2024": 111.1,
+              "2025": 63.0
+            }
+          }
+        }
+      }
+    },
+    "Gadchiroli": {
+      "division": "vidarbha",
+      "lat": 20.1809,
+      "lon": 80.003,
+      "soil_type": "Red Loam & Clayey Valley Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        5.8,
+        7.0
+      ],
+      "typical_oc_pct": 0.68,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "rice",
+        "cotton",
+        "pigeon_pea",
+        "maize",
+        "black_gram",
+        "chilli"
+      ],
+      "notes": "High rainfall forest-fringe district dominated by Kharif paddy.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1701.7,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1127.9,
+          "2022": 2037.6,
+          "2023": 1613.9,
+          "2024": 2106.9,
+          "2025": 1622.1
+        },
+        "annual_temp_avg_c": 27.0,
+        "annual_temp_by_year_c": {
+          "2021": 27.1,
+          "2022": 26.8,
+          "2023": 27.1,
+          "2024": 27.6,
+          "2025": 26.6
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 27.7,
+            "avg_max_temp_c": 31.8,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 1576.3,
+            "avg_humidity_pct": 78.2,
+            "rainfall_by_year_mm": {
+              "2021": 1028.9,
+              "2022": 1954.9,
+              "2023": 1451.6,
+              "2024": 1913.1,
+              "2025": 1532.9
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.0,
+            "avg_max_temp_c": 30.0,
+            "avg_min_temp_c": 17.0,
+            "avg_rainfall_mm": 59.4,
+            "avg_humidity_pct": 58.4,
+            "rainfall_by_year_mm": {
+              "2022": 134.0,
+              "2023": 8.7,
+              "2024": 78.9,
+              "2025": 15.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.3,
+            "avg_max_temp_c": 38.3,
+            "avg_min_temp_c": 24.9,
+            "avg_rainfall_mm": 75.8,
+            "avg_humidity_pct": 41.3,
+            "rainfall_by_year_mm": {
+              "2021": 15.0,
+              "2022": 23.2,
+              "2023": 140.4,
+              "2024": 118.3,
+              "2025": 82.2
+            }
+          }
+        }
+      }
+    },
+    "Chhatrapati Sambhajinagar": {
+      "division": "marathwada",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "soil_type": "Medium Black Cotton Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.48,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "maize",
+        "soybean",
+        "pigeon_pea",
+        "sorghum",
+        "pearl_millet",
+        "wheat",
+        "chickpea",
+        "onion"
+      ],
+      "notes": "Dry-to-moderate rainfed belt; strong maize, cotton, bajra, and soybean acreage.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1045.6,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1042.1,
+          "2022": 1056.5,
+          "2023": 821.0,
+          "2024": 1247.5,
+          "2025": 1060.8
+        },
+        "annual_temp_avg_c": 25.5,
+        "annual_temp_by_year_c": {
+          "2021": 25.4,
+          "2022": 25.6,
+          "2023": 25.4,
+          "2024": 25.7,
+          "2025": 25.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 25.1,
+            "avg_max_temp_c": 29.5,
+            "avg_min_temp_c": 21.9,
+            "avg_rainfall_mm": 957.8,
+            "avg_humidity_pct": 77.8,
+            "rainfall_by_year_mm": {
+              "2021": 951.5,
+              "2022": 1043.1,
+              "2023": 718.0,
+              "2024": 1185.8,
+              "2025": 890.5
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.6,
+            "avg_max_temp_c": 28.6,
+            "avg_min_temp_c": 17.1,
+            "avg_rainfall_mm": 40.5,
+            "avg_humidity_pct": 52.6,
+            "rainfall_by_year_mm": {
+              "2022": 64.1,
+              "2023": 14.3,
+              "2024": 55.0,
+              "2025": 28.6
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.0,
+            "avg_max_temp_c": 36.6,
+            "avg_min_temp_c": 23.6,
+            "avg_rainfall_mm": 53.0,
+            "avg_humidity_pct": 33.6,
+            "rainfall_by_year_mm": {
+              "2021": 26.2,
+              "2022": 1.2,
+              "2023": 42.9,
+              "2024": 29.3,
+              "2025": 165.6
+            }
+          }
+        }
+      }
+    },
+    "Jalna": {
+      "division": "marathwada",
+      "lat": 19.8347,
+      "lon": 75.8816,
+      "soil_type": "Medium-to-Deep Black Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.3,
+        8.2
+      ],
+      "typical_oc_pct": 0.47,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "maize",
+        "pigeon_pea",
+        "pearl_millet",
+        "wheat",
+        "chickpea",
+        "sorghum"
+      ],
+      "notes": "Seed-production hub with cotton, maize, soybean, and sweet lime/pulses.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1136.4,
+        "annual_rainfall_by_year_mm": {
+          "2021": 978.1,
+          "2022": 1205.2,
+          "2023": 875.5,
+          "2024": 1495.2,
+          "2025": 1128.0
+        },
+        "annual_temp_avg_c": 26.1,
+        "annual_temp_by_year_c": {
+          "2021": 26.1,
+          "2022": 26.2,
+          "2023": 25.9,
+          "2024": 26.2,
+          "2025": 25.8
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.0,
+            "avg_max_temp_c": 30.4,
+            "avg_min_temp_c": 22.7,
+            "avg_rainfall_mm": 1043.6,
+            "avg_humidity_pct": 75.7,
+            "rainfall_by_year_mm": {
+              "2021": 895.6,
+              "2022": 1180.3,
+              "2023": 726.5,
+              "2024": 1420.2,
+              "2025": 995.6
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.6,
+            "avg_max_temp_c": 29.1,
+            "avg_min_temp_c": 16.8,
+            "avg_rainfall_mm": 47.5,
+            "avg_humidity_pct": 54.5,
+            "rainfall_by_year_mm": {
+              "2022": 61.0,
+              "2023": 21.3,
+              "2024": 89.9,
+              "2025": 17.6
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.7,
+            "avg_max_temp_c": 37.5,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 51.4,
+            "avg_humidity_pct": 32.9,
+            "rainfall_by_year_mm": {
+              "2021": 18.8,
+              "2022": 8.4,
+              "2023": 55.2,
+              "2024": 49.3,
+              "2025": 125.1
+            }
+          }
+        }
+      }
+    },
+    "Parbhani": {
+      "division": "marathwada",
+      "lat": 19.2608,
+      "lon": 76.7748,
+      "soil_type": "Deep Black Cotton Soil (Vertisol)",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.3,
+        8.3
+      ],
+      "typical_oc_pct": 0.5,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "soybean",
+        "cotton",
+        "pigeon_pea",
+        "sorghum",
+        "chickpea",
+        "green_gram",
+        "black_gram",
+        "turmeric",
+        "wheat"
+      ],
+      "notes": "Home to VNMKV Parbhani; deep black soils retain residual moisture for Rabi jowar & gram.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1234.0,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1197.9,
+          "2022": 1264.9,
+          "2023": 785.3,
+          "2024": 1572.3,
+          "2025": 1349.8
+        },
+        "annual_temp_avg_c": 26.8,
+        "annual_temp_by_year_c": {
+          "2021": 26.9,
+          "2022": 26.8,
+          "2023": 26.6,
+          "2024": 27.1,
+          "2025": 26.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.6,
+            "avg_max_temp_c": 31.0,
+            "avg_min_temp_c": 23.2,
+            "avg_rainfall_mm": 1153.8,
+            "avg_humidity_pct": 75.2,
+            "rainfall_by_year_mm": {
+              "2021": 1136.1,
+              "2022": 1255.5,
+              "2023": 656.5,
+              "2024": 1516.9,
+              "2025": 1203.8
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.4,
+            "avg_max_temp_c": 30.0,
+            "avg_min_temp_c": 17.3,
+            "avg_rainfall_mm": 26.0,
+            "avg_humidity_pct": 54.3,
+            "rainfall_by_year_mm": {
+              "2022": 27.2,
+              "2023": 2.2,
+              "2024": 56.7,
+              "2025": 17.7
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.5,
+            "avg_max_temp_c": 38.3,
+            "avg_min_temp_c": 24.9,
+            "avg_rainfall_mm": 56.5,
+            "avg_humidity_pct": 33.3,
+            "rainfall_by_year_mm": {
+              "2021": 31.2,
+              "2022": 0.7,
+              "2023": 80.2,
+              "2024": 28.8,
+              "2025": 141.6
+            }
+          }
+        }
+      }
+    },
+    "Hingoli": {
+      "division": "marathwada",
+      "lat": 19.7173,
+      "lon": 77.1494,
+      "soil_type": "Deep Black Cotton Soil",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.52,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "soybean",
+        "turmeric",
+        "cotton",
+        "pigeon_pea",
+        "chickpea",
+        "wheat",
+        "green_gram"
+      ],
+      "notes": "Prominent turmeric, soybean, and gram district.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1196.0,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1186.5,
+          "2022": 1229.1,
+          "2023": 858.3,
+          "2024": 1418.2,
+          "2025": 1287.9
+        },
+        "annual_temp_avg_c": 26.3,
+        "annual_temp_by_year_c": {
+          "2021": 26.2,
+          "2022": 26.3,
+          "2023": 26.1,
+          "2024": 26.5,
+          "2025": 26.1
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.2,
+            "avg_max_temp_c": 30.4,
+            "avg_min_temp_c": 23.0,
+            "avg_rainfall_mm": 1114.4,
+            "avg_humidity_pct": 76.8,
+            "rainfall_by_year_mm": {
+              "2021": 1146.3,
+              "2022": 1212.8,
+              "2023": 718.4,
+              "2024": 1360.7,
+              "2025": 1133.6
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.8,
+            "avg_max_temp_c": 29.3,
+            "avg_min_temp_c": 17.1,
+            "avg_rainfall_mm": 24.2,
+            "avg_humidity_pct": 54.9,
+            "rainfall_by_year_mm": {
+              "2022": 23.0,
+              "2023": 9.3,
+              "2024": 54.9,
+              "2025": 9.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.9,
+            "avg_max_temp_c": 37.6,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 60.5,
+            "avg_humidity_pct": 34.2,
+            "rainfall_by_year_mm": {
+              "2021": 20.1,
+              "2022": 1.1,
+              "2023": 85.5,
+              "2024": 46.1,
+              "2025": 149.8
+            }
+          }
+        }
+      }
+    },
+    "Nanded": {
+      "division": "marathwada",
+      "lat": 19.1383,
+      "lon": 77.321,
+      "soil_type": "Deep Black Cotton Soil",
+      "soil_texture_key": "clay",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.52,
+      "drainage": "Slow to moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pigeon_pea",
+        "turmeric",
+        "sugarcane",
+        "sorghum",
+        "chickpea",
+        "green_gram"
+      ],
+      "notes": "Godavari basin supports cotton, soybean, turmeric, and sugarcane.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1201.1,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1171.1,
+          "2022": 1388.3,
+          "2023": 834.4,
+          "2024": 1327.3,
+          "2025": 1284.3
+        },
+        "annual_temp_avg_c": 27.0,
+        "annual_temp_by_year_c": {
+          "2021": 27.1,
+          "2022": 27.0,
+          "2023": 26.8,
+          "2024": 27.5,
+          "2025": 26.7
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.8,
+            "avg_max_temp_c": 31.1,
+            "avg_min_temp_c": 23.6,
+            "avg_rainfall_mm": 1112.5,
+            "avg_humidity_pct": 76.1,
+            "rainfall_by_year_mm": {
+              "2021": 1116.6,
+              "2022": 1354.8,
+              "2023": 701.8,
+              "2024": 1246.6,
+              "2025": 1142.5
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.8,
+            "avg_max_temp_c": 30.4,
+            "avg_min_temp_c": 17.7,
+            "avg_rainfall_mm": 25.1,
+            "avg_humidity_pct": 55.2,
+            "rainfall_by_year_mm": {
+              "2022": 42.6,
+              "2023": 8.2,
+              "2024": 33.6,
+              "2025": 15.9
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 31.6,
+            "avg_max_temp_c": 38.4,
+            "avg_min_temp_c": 25.0,
+            "avg_rainfall_mm": 65.6,
+            "avg_humidity_pct": 35.9,
+            "rainfall_by_year_mm": {
+              "2021": 23.0,
+              "2022": 6.8,
+              "2023": 101.0,
+              "2024": 61.9,
+              "2025": 135.5
+            }
+          }
+        }
+      }
+    },
+    "Beed": {
+      "division": "marathwada",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "soil_type": "Shallow-to-Medium Black Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.3,
+        8.3
+      ],
+      "typical_oc_pct": 0.44,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "cotton",
+        "soybean",
+        "pearl_millet",
+        "sorghum",
+        "pigeon_pea",
+        "sugarcane",
+        "chickpea",
+        "onion"
+      ],
+      "notes": "Frequent dry spells make drought-tolerant bajra, jowar, tur, and moisture conservation vital.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1130.5,
+        "annual_rainfall_by_year_mm": {
+          "2021": 1008.3,
+          "2022": 1224.4,
+          "2023": 780.6,
+          "2024": 1389.8,
+          "2025": 1249.6
+        },
+        "annual_temp_avg_c": 26.2,
+        "annual_temp_by_year_c": {
+          "2021": 26.3,
+          "2022": 26.2,
+          "2023": 26.2,
+          "2024": 26.5,
+          "2025": 25.9
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.0,
+            "avg_max_temp_c": 30.4,
+            "avg_min_temp_c": 22.6,
+            "avg_rainfall_mm": 1033.8,
+            "avg_humidity_pct": 74.6,
+            "rainfall_by_year_mm": {
+              "2021": 914.6,
+              "2022": 1209.9,
+              "2023": 612.0,
+              "2024": 1356.9,
+              "2025": 1075.8
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 23.1,
+            "avg_max_temp_c": 29.7,
+            "avg_min_temp_c": 17.0,
+            "avg_rainfall_mm": 37.3,
+            "avg_humidity_pct": 54.1,
+            "rainfall_by_year_mm": {
+              "2022": 57.2,
+              "2023": 11.7,
+              "2024": 72.7,
+              "2025": 7.7
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.7,
+            "avg_max_temp_c": 37.5,
+            "avg_min_temp_c": 24.0,
+            "avg_rainfall_mm": 60.9,
+            "avg_humidity_pct": 33.9,
+            "rainfall_by_year_mm": {
+              "2021": 22.7,
+              "2022": 5.4,
+              "2023": 91.1,
+              "2024": 22.0,
+              "2025": 163.3
+            }
+          }
+        }
+      }
+    },
+    "Latur": {
+      "division": "marathwada",
+      "lat": 18.4088,
+      "lon": 76.5604,
+      "soil_type": "Medium-to-Deep Black Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.2,
+        8.2
+      ],
+      "typical_oc_pct": 0.5,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "soybean",
+        "pigeon_pea",
+        "chickpea",
+        "sorghum",
+        "sugarcane",
+        "green_gram",
+        "black_gram",
+        "sunflower"
+      ],
+      "notes": "Major soybean and pulse processing hub of Maharashtra.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1077.0,
+        "annual_rainfall_by_year_mm": {
+          "2021": 988.3,
+          "2022": 1027.1,
+          "2023": 737.3,
+          "2024": 1437.7,
+          "2025": 1194.4
+        },
+        "annual_temp_avg_c": 25.5,
+        "annual_temp_by_year_c": {
+          "2021": 25.2,
+          "2022": 25.3,
+          "2023": 25.5,
+          "2024": 25.8,
+          "2025": 25.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 25.0,
+            "avg_max_temp_c": 29.3,
+            "avg_min_temp_c": 21.7,
+            "avg_rainfall_mm": 957.7,
+            "avg_humidity_pct": 77.0,
+            "rainfall_by_year_mm": {
+              "2021": 899.6,
+              "2022": 989.2,
+              "2023": 623.4,
+              "2024": 1380.7,
+              "2025": 895.4
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.7,
+            "avg_max_temp_c": 29.3,
+            "avg_min_temp_c": 16.7,
+            "avg_rainfall_mm": 29.8,
+            "avg_humidity_pct": 54.1,
+            "rainfall_by_year_mm": {
+              "2022": 32.6,
+              "2023": 18.4,
+              "2024": 54.7,
+              "2025": 13.5
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.9,
+            "avg_max_temp_c": 36.6,
+            "avg_min_temp_c": 23.5,
+            "avg_rainfall_mm": 91.5,
+            "avg_humidity_pct": 36.3,
+            "rainfall_by_year_mm": {
+              "2021": 44.6,
+              "2022": 17.4,
+              "2023": 60.7,
+              "2024": 41.0,
+              "2025": 294.0
+            }
+          }
+        }
+      }
+    },
+    "Dharashiv": {
+      "division": "marathwada",
+      "lat": 18.1856,
+      "lon": 76.0419,
+      "soil_type": "Shallow-to-Medium Black Soil",
+      "soil_texture_key": "clay_loam",
+      "typical_ph": [
+        7.3,
+        8.3
+      ],
+      "typical_oc_pct": 0.45,
+      "drainage": "Moderate",
+      "traditional_crops": [
+        "soybean",
+        "pigeon_pea",
+        "sorghum",
+        "chickpea",
+        "green_gram",
+        "black_gram",
+        "sugarcane",
+        "onion"
+      ],
+      "notes": "Semi-arid pulse and Rabi jowar belt; rain-skip irrigation saves critical groundwater.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 1209.2,
+        "annual_rainfall_by_year_mm": {
+          "2021": 980.5,
+          "2022": 1159.2,
+          "2023": 926.5,
+          "2024": 1703.2,
+          "2025": 1276.7
+        },
+        "annual_temp_avg_c": 25.3,
+        "annual_temp_by_year_c": {
+          "2021": 24.8,
+          "2022": 25.2,
+          "2023": 25.5,
+          "2024": 25.6,
+          "2025": 25.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 24.6,
+            "avg_max_temp_c": 28.9,
+            "avg_min_temp_c": 21.4,
+            "avg_rainfall_mm": 1080.7,
+            "avg_humidity_pct": 78.6,
+            "rainfall_by_year_mm": {
+              "2021": 880.0,
+              "2022": 1102.5,
+              "2023": 740.2,
+              "2024": 1649.2,
+              "2025": 1031.5
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 22.9,
+            "avg_max_temp_c": 29.0,
+            "avg_min_temp_c": 17.7,
+            "avg_rainfall_mm": 42.6,
+            "avg_humidity_pct": 52.9,
+            "rainfall_by_year_mm": {
+              "2022": 35.6,
+              "2023": 16.9,
+              "2024": 106.2,
+              "2025": 11.5
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.5,
+            "avg_max_temp_c": 35.9,
+            "avg_min_temp_c": 23.4,
+            "avg_rainfall_mm": 88.2,
+            "avg_humidity_pct": 37.6,
+            "rainfall_by_year_mm": {
+              "2021": 44.4,
+              "2022": 38.8,
+              "2023": 85.6,
+              "2024": 36.5,
+              "2025": 235.8
+            }
+          }
+        }
+      }
+    },
+    "Ratnagiri": {
+      "division": "konkan",
+      "lat": 16.9902,
+      "lon": 73.312,
+      "soil_type": "Lateritic Acidic Soil",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        5.2,
+        6.2
+      ],
+      "typical_oc_pct": 0.8,
+      "drainage": "Rapid",
+      "traditional_crops": [
+        "mango",
+        "rice",
+        "finger_millet",
+        "banana",
+        "brinjal",
+        "okra",
+        "black_gram"
+      ],
+      "notes": "World-famous Alphonso mango & heavy-monsoon paddy belt on acidic lateritic soils.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 3299.6,
+        "annual_rainfall_by_year_mm": {
+          "2021": 3732.1,
+          "2022": 3040.5,
+          "2023": 2649.6,
+          "2024": 3573.4,
+          "2025": 3502.5
+        },
+        "annual_temp_avg_c": 26.8,
+        "annual_temp_by_year_c": {
+          "2021": 26.7,
+          "2022": 26.5,
+          "2023": 27.2,
+          "2024": 26.9,
+          "2025": 26.5
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.0,
+            "avg_max_temp_c": 28.3,
+            "avg_min_temp_c": 24.2,
+            "avg_rainfall_mm": 3040.6,
+            "avg_humidity_pct": 87.6,
+            "rainfall_by_year_mm": {
+              "2021": 3355.6,
+              "2022": 2973.0,
+              "2023": 2529.4,
+              "2024": 3509.7,
+              "2025": 2835.1
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 26.3,
+            "avg_max_temp_c": 31.9,
+            "avg_min_temp_c": 22.1,
+            "avg_rainfall_mm": 73.5,
+            "avg_humidity_pct": 59.4,
+            "rainfall_by_year_mm": {
+              "2022": 154.5,
+              "2023": 16.0,
+              "2024": 84.2,
+              "2025": 39.5
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 28.6,
+            "avg_max_temp_c": 32.9,
+            "avg_min_temp_c": 25.2,
+            "avg_rainfall_mm": 195.0,
+            "avg_humidity_pct": 69.3,
+            "rainfall_by_year_mm": {
+              "2021": 221.5,
+              "2022": 44.0,
+              "2023": 38.1,
+              "2024": 21.9,
+              "2025": 649.6
+            }
+          }
+        }
+      }
+    },
+    "Sindhudurg": {
+      "division": "konkan",
+      "lat": 16.3492,
+      "lon": 73.5594,
+      "soil_type": "Lateritic Acidic Soil",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        5.1,
+        6.1
+      ],
+      "typical_oc_pct": 0.82,
+      "drainage": "Rapid",
+      "traditional_crops": [
+        "mango",
+        "rice",
+        "finger_millet",
+        "banana",
+        "chilli",
+        "okra",
+        "black_gram"
+      ],
+      "notes": "Very high monsoon rainfall (>3,000 mm); lime amendment helps acidic vegetable plots.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 2971.3,
+        "annual_rainfall_by_year_mm": {
+          "2021": 2995.4,
+          "2022": 2756.5,
+          "2023": 2324.5,
+          "2024": 3321.2,
+          "2025": 3458.9
+        },
+        "annual_temp_avg_c": 26.7,
+        "annual_temp_by_year_c": {
+          "2021": 26.6,
+          "2022": 26.5,
+          "2023": 27.3,
+          "2024": 26.9,
+          "2025": 26.4
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 25.6,
+            "avg_max_temp_c": 28.9,
+            "avg_min_temp_c": 23.4,
+            "avg_rainfall_mm": 2656.0,
+            "avg_humidity_pct": 88.9,
+            "rainfall_by_year_mm": {
+              "2021": 2435.2,
+              "2022": 2617.7,
+              "2023": 2240.0,
+              "2024": 3230.0,
+              "2025": 2757.3
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 26.4,
+            "avg_max_temp_c": 33.6,
+            "avg_min_temp_c": 21.3,
+            "avg_rainfall_mm": 75.1,
+            "avg_humidity_pct": 60.0,
+            "rainfall_by_year_mm": {
+              "2022": 207.4,
+              "2023": 17.4,
+              "2024": 42.7,
+              "2025": 32.8
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.1,
+            "avg_max_temp_c": 35.8,
+            "avg_min_temp_c": 24.5,
+            "avg_rainfall_mm": 245.1,
+            "avg_humidity_pct": 67.3,
+            "rainfall_by_year_mm": {
+              "2021": 331.0,
+              "2022": 120.1,
+              "2023": 50.2,
+              "2024": 50.4,
+              "2025": 673.7
+            }
+          }
+        }
+      }
+    },
+    "Raigad": {
+      "division": "konkan",
+      "lat": 18.5158,
+      "lon": 73.1822,
+      "soil_type": "Coastal Alluvial & Lateritic Loam",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        5.5,
+        6.5
+      ],
+      "typical_oc_pct": 0.72,
+      "drainage": "Moderate to rapid",
+      "traditional_crops": [
+        "rice",
+        "finger_millet",
+        "mango",
+        "banana",
+        "brinjal",
+        "okra",
+        "chilli"
+      ],
+      "notes": "High-rainfall Kharif paddy belt with horticultural orchards on gentle slopes.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 2487.2,
+        "annual_rainfall_by_year_mm": {
+          "2021": 2292.2,
+          "2022": 2491.3,
+          "2023": 2028.8,
+          "2024": 2593.0,
+          "2025": 3030.9
+        },
+        "annual_temp_avg_c": 27.2,
+        "annual_temp_by_year_c": {
+          "2021": 27.2,
+          "2022": 27.0,
+          "2023": 27.7,
+          "2024": 27.2,
+          "2025": 26.6
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.5,
+            "avg_max_temp_c": 30.1,
+            "avg_min_temp_c": 24.1,
+            "avg_rainfall_mm": 2315.2,
+            "avg_humidity_pct": 87.7,
+            "rainfall_by_year_mm": {
+              "2021": 2007.4,
+              "2022": 2459.7,
+              "2023": 1977.9,
+              "2024": 2549.8,
+              "2025": 2581.0
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 25.8,
+            "avg_max_temp_c": 33.8,
+            "avg_min_temp_c": 19.7,
+            "avg_rainfall_mm": 40.0,
+            "avg_humidity_pct": 58.7,
+            "rainfall_by_year_mm": {
+              "2022": 122.0,
+              "2023": 4.2,
+              "2024": 28.7,
+              "2025": 5.0
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 30.0,
+            "avg_max_temp_c": 37.9,
+            "avg_min_temp_c": 24.4,
+            "avg_rainfall_mm": 128.6,
+            "avg_humidity_pct": 59.7,
+            "rainfall_by_year_mm": {
+              "2021": 168.0,
+              "2022": 13.5,
+              "2023": 21.5,
+              "2024": 37.1,
+              "2025": 403.0
+            }
+          }
+        }
+      }
+    },
+    "Palghar": {
+      "division": "konkan",
+      "lat": 19.6967,
+      "lon": 72.7699,
+      "soil_type": "Coastal Sandy Loam & Lateritic Soil",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        5.6,
+        6.6
+      ],
+      "typical_oc_pct": 0.68,
+      "drainage": "Good",
+      "traditional_crops": [
+        "rice",
+        "finger_millet",
+        "mango",
+        "banana",
+        "brinjal",
+        "okra",
+        "chilli",
+        "tomato"
+      ],
+      "notes": "Coastal humid belt supplying fresh vegetables, rice, and tropical fruits.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 2279.7,
+        "annual_rainfall_by_year_mm": {
+          "2021": 2303.7,
+          "2022": 2360.5,
+          "2023": 1951.2,
+          "2024": 2326.3,
+          "2025": 2457.0
+        },
+        "annual_temp_avg_c": 26.7,
+        "annual_temp_by_year_c": {
+          "2021": 26.5,
+          "2022": 26.4,
+          "2023": 27.0,
+          "2024": 26.8,
+          "2025": 26.7
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.9,
+            "avg_max_temp_c": 29.7,
+            "avg_min_temp_c": 24.8,
+            "avg_rainfall_mm": 2161.4,
+            "avg_humidity_pct": 85.1,
+            "rainfall_by_year_mm": {
+              "2021": 1899.1,
+              "2022": 2343.2,
+              "2023": 1906.9,
+              "2024": 2314.1,
+              "2025": 2343.5
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 24.8,
+            "avg_max_temp_c": 31.5,
+            "avg_min_temp_c": 19.7,
+            "avg_rainfall_mm": 52.3,
+            "avg_humidity_pct": 58.3,
+            "rainfall_by_year_mm": {
+              "2022": 179.4,
+              "2023": 3.5,
+              "2024": 24.0,
+              "2025": 2.2
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 28.8,
+            "avg_max_temp_c": 34.6,
+            "avg_min_temp_c": 23.9,
+            "avg_rainfall_mm": 73.3,
+            "avg_humidity_pct": 64.7,
+            "rainfall_by_year_mm": {
+              "2021": 228.7,
+              "2022": 6.4,
+              "2023": 19.7,
+              "2024": 8.3,
+              "2025": 103.2
+            }
+          }
+        }
+      }
+    },
+    "Thane": {
+      "division": "konkan",
+      "lat": 19.2183,
+      "lon": 72.9781,
+      "soil_type": "Coastal Loam & Medium Lateritic Soil",
+      "soil_texture_key": "sandy_loam",
+      "typical_ph": [
+        5.6,
+        6.7
+      ],
+      "typical_oc_pct": 0.66,
+      "drainage": "Good",
+      "traditional_crops": [
+        "rice",
+        "finger_millet",
+        "okra",
+        "brinjal",
+        "chilli",
+        "banana",
+        "mango"
+      ],
+      "notes": "High-rainfall coastal district suited to paddy and short-duration vegetables.",
+      "verified": false,
+      "historical_weather": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "source": "Open-Meteo Historical Weather Archive (ERA5 Reanalysis, 2021-2025)",
+        "annual_rainfall_avg_mm": 2150.9,
+        "annual_rainfall_by_year_mm": {
+          "2021": 2074.1,
+          "2022": 2206.3,
+          "2023": 1793.0,
+          "2024": 2365.8,
+          "2025": 2315.2
+        },
+        "annual_temp_avg_c": 27.2,
+        "annual_temp_by_year_c": {
+          "2021": 27.0,
+          "2022": 26.7,
+          "2023": 27.4,
+          "2024": 27.3,
+          "2025": 27.3
+        },
+        "seasons": {
+          "kharif": {
+            "avg_temp_c": 26.8,
+            "avg_max_temp_c": 30.1,
+            "avg_min_temp_c": 24.5,
+            "avg_rainfall_mm": 2030.2,
+            "avg_humidity_pct": 86.1,
+            "rainfall_by_year_mm": {
+              "2021": 1711.6,
+              "2022": 2195.7,
+              "2023": 1742.4,
+              "2024": 2354.3,
+              "2025": 2146.8
+            }
+          },
+          "rabi": {
+            "avg_temp_c": 25.5,
+            "avg_max_temp_c": 33.5,
+            "avg_min_temp_c": 19.3,
+            "avg_rainfall_mm": 38.1,
+            "avg_humidity_pct": 57.9,
+            "rainfall_by_year_mm": {
+              "2022": 133.2,
+              "2023": 2.9,
+              "2024": 14.0,
+              "2025": 2.2
+            }
+          },
+          "zaid": {
+            "avg_temp_c": 29.9,
+            "avg_max_temp_c": 37.4,
+            "avg_min_temp_c": 24.2,
+            "avg_rainfall_mm": 87.2,
+            "avg_humidity_pct": 60.5,
+            "rainfall_by_year_mm": {
+              "2021": 228.6,
+              "2022": 3.5,
+              "2023": 40.0,
+              "2024": 5.2,
+              "2025": 158.7
+            }
+          }
+        }
+      }
+    }
+  }
+}

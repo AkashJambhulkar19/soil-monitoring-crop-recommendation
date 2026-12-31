@@ -1,0 +1,37 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (NEVER commit)
+.env
+.env.local
+.firebaserc
+*service-account*.json
+*credentials*.json
+google-services.json
+GoogleService-Info.plist
+
+# Large generated/duplicate files (auto-rebuilt from 4-village.csv.zip on first run)
+data/india_lgd/4-village.csv
+data/india_lgd/__MACOSX/
+data/india_geo.db
+
+# Local runtime customer records
+data/registered_farms.json
+
+# Node / Flutter build artifacts
+functions/node_modules/
+functions/lib/
+app/build/
+app/.dart_tool/
+firmware/.pio/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

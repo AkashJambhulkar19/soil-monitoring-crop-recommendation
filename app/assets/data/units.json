@@ -1,0 +1,83 @@
+{
+  "_comment": "Standard land unit conversion factors to Hectare (ha). Formula: area_ha = area_in_unit * conversion_factor_to_ha",
+  "base_unit": "hectare",
+  "standard_units": {
+    "hectare": {
+      "display_name": "Hectare (हेक्टेयर / हेक्टर)",
+      "factor_to_ha": 1.0,
+      "symbol": "ha"
+    },
+    "acre": {
+      "display_name": "Acre (एकड़ / एकर)",
+      "factor_to_ha": 0.4047,
+      "symbol": "ac"
+    },
+    "guntha": {
+      "display_name": "Guntha (गुंठा)",
+      "factor_to_ha": 0.010117,
+      "symbol": "guntha"
+    }
+  },
+  "bigha_by_state": {
+    "default": {
+      "state_name": "General Standard (Pucca Bigha)",
+      "factor_to_ha": 0.2529,
+      "area_in_sq_meters": 2529.28,
+      "note": "Standard 1 Pucca Bigha = 0.2529 ha (approx 5/8 acre)"
+    },
+    "rajasthan": {
+      "state_name": "Rajasthan",
+      "factor_to_ha": 0.2529,
+      "area_in_sq_meters": 2529.0,
+      "note": "Standard Pucca Bigha in Rajasthan: 27,225 sq ft (~0.2529 ha)"
+    },
+    "uttar_pradesh_west": {
+      "state_name": "Uttar Pradesh (Western)",
+      "factor_to_ha": 0.2529,
+      "area_in_sq_meters": 2529.0,
+      "note": "Standard Pucca Bigha in Western UP (~0.2529 ha)"
+    },
+    "uttar_pradesh_east": {
+      "state_name": "Uttar Pradesh (Eastern) & Bihar",
+      "factor_to_ha": 0.2508,
+      "area_in_sq_meters": 2508.38,
+      "note": "Standard Bigha in Eastern UP and parts of Bihar (approx 20 Kathas)"
+    },
+    "madhya_pradesh": {
+      "state_name": "Madhya Pradesh",
+      "factor_to_ha": 0.2529,
+      "area_in_sq_meters": 2529.0,
+      "note": "Standard Pucca Bigha in Madhya Pradesh (~0.2529 ha)"
+    },
+    "gujarat": {
+      "state_name": "Gujarat",
+      "factor_to_ha": 0.1619,
+      "area_in_sq_meters": 1618.74,
+      "note": "Vigha in Gujarat is traditionally 16 Gunthas (~0.40 acre or 0.1619 ha)"
+    },
+    "west_bengal": {
+      "state_name": "West Bengal",
+      "factor_to_ha": 0.1338,
+      "area_in_sq_meters": 1337.8,
+      "note": "Standard Bigha in West Bengal (~14,400 sq ft or 0.1338 ha)"
+    },
+    "punjab_haryana": {
+      "state_name": "Punjab & Haryana",
+      "factor_to_ha": 0.2529,
+      "area_in_sq_meters": 2529.0,
+      "note": "Pucca Bigha = 4 Kanals or 0.2529 ha (often measured in Killa / Acre)"
+    },
+    "assam": {
+      "state_name": "Assam",
+      "factor_to_ha": 0.1338,
+      "area_in_sq_meters": 1337.8,
+      "note": "Bigha in Assam: 5 Kathas (~14,400 sq ft or 0.1338 ha)"
+    },
+    "himachal_pradesh": {
+      "state_name": "Himachal Pradesh",
+      "factor_to_ha": 0.0809,
+      "area_in_sq_meters": 809.0,
+      "note": "Standard Bigha in Himachal Pradesh is ~809 sq meters (~0.2 acre)"
+    }
+  }
+}

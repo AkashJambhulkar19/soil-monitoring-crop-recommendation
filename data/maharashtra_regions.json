@@ -1,0 +1,83 @@
+{
+  "_disclaimer": "Advisory only. Regional profiles are indicative agro-climatic summaries for Maharashtra. Confirm final recommendations with your local Krishi Vigyan Kendra (KVK) and State Agricultural University (SAU).",
+  "state_id": "maharashtra",
+  "state_name": "Maharashtra (महाराष्ट्र)",
+  "official_land_units": "Hectare, Are, Acre, Guntha (7/12 Satbara standard: 40 Gunthas = 1 Acre)",
+  "regions": {
+    "north_maharashtra": {
+      "name": "North Maharashtra (Khandesh / नाशिक विभाग)",
+      "short_name": "North Maharashtra (Khandesh)",
+      "districts": ["Nashik", "Jalgaon", "Dhule", "Nandurbar"],
+      "sau": "MPKV Rahuri (Mahatma Phule Krishi Vidyapeeth)",
+      "default_soil_texture": "loam",
+      "soil_description": "Medium black & alluvial loam soils (good drainage in uplands)",
+      "typical_ph": [6.8, 7.9],
+      "typical_rainfall_mm": [550, 850],
+      "default_water_option": "Medium / Rainfed Canal (~650 mm)",
+      "default_temp_c": 26.0,
+      "key_crop_ids": ["onion", "banana", "cotton", "maize", "wheat", "tomato", "pomegranate", "soybean", "groundnut", "pearl_millet"],
+      "regional_notes": "Major onion, banana (Jalgaon), and pomegranate belt. Watch for late-kharif onion moisture stress and drip-fertigation scheduling.",
+      "verified": false
+    },
+    "western_maharashtra": {
+      "name": "Western Maharashtra (Desh / पुणे विभाग)",
+      "short_name": "Western Maharashtra (Desh)",
+      "districts": ["Pune", "Satara", "Sangli", "Solapur", "Kolhapur", "Ahilyanagar"],
+      "sau": "MPKV Rahuri (Mahatma Phule Krishi Vidyapeeth)",
+      "default_soil_texture": "loam",
+      "soil_description": "Medium-to-deep black & fertile river-basin loam soils",
+      "typical_ph": [6.8, 7.8],
+      "typical_rainfall_mm": [500, 900],
+      "default_water_option": "High / Assured Tube Well / River (~1000 mm)",
+      "default_temp_c": 25.0,
+      "key_crop_ids": ["sugarcane", "onion", "wheat", "sorghum", "pomegranate", "tomato", "groundnut", "chickpea", "maize", "turmeric"],
+      "regional_notes": "Canal-irrigated sugarcane, vegetable, and fruit belt with rain-shadow pockets (e.g., Solapur/eastern Ahilyanagar) suited for Rabi Jowar and Gram.",
+      "verified": false
+    },
+    "vidarbha": {
+      "name": "Vidarbha (विदर्भ)",
+      "short_name": "Vidarbha",
+      "districts": ["Nagpur", "Amravati", "Akola", "Buldhana", "Wardha", "Yavatmal", "Washim", "Chandrapur", "Bhandara", "Gondia", "Gadchiroli"],
+      "sau": "Dr. PDKV Akola (Panjabrao Deshmukh Krishi Vidyapeeth)",
+      "default_soil_texture": "clay",
+      "soil_description": "Deep black cotton soil (Vertisol) — high water retention, heavy clay",
+      "typical_ph": [7.0, 8.2],
+      "typical_rainfall_mm": [700, 1200],
+      "default_water_option": "Medium / Rainfed Canal (~650 mm)",
+      "default_temp_c": 27.0,
+      "key_crop_ids": ["cotton", "soybean", "pigeon_pea", "wheat", "chickpea", "sorghum", "rice", "chilli", "turmeric"],
+      "regional_notes": "Dominated by Kharif cotton, soybean, and tur (pigeon pea) on deep black cotton soils; eastern Vidarbha (Bhandara/Gondia/Gadchiroli) is a major paddy zone.",
+      "verified": false
+    },
+    "marathwada": {
+      "name": "Marathwada (मराठवाडा)",
+      "short_name": "Marathwada",
+      "districts": ["Chhatrapati Sambhajinagar", "Jalna", "Parbhani", "Hingoli", "Nanded", "Beed", "Latur", "Dharashiv"],
+      "sau": "VNMKV Parbhani (Vasantrao Naik Marathwada Krishi Vidyapeeth)",
+      "default_soil_texture": "clay_loam",
+      "soil_description": "Medium-to-deep black cotton & clay loam soils",
+      "typical_ph": [7.2, 8.3],
+      "typical_rainfall_mm": [550, 850],
+      "default_water_option": "Low / Dryland / Limited Water (~380 mm)",
+      "default_temp_c": 27.0,
+      "key_crop_ids": ["cotton", "soybean", "pigeon_pea", "sorghum", "pearl_millet", "chickpea", "green_gram", "black_gram", "sugarcane", "turmeric"],
+      "regional_notes": "Dryland/semi-arid belt favoring drought-tolerant pulses, jowar, bajra, cotton, and soybean. Moisture conservation and rain-skip irrigation are critical.",
+      "verified": false
+    },
+    "konkan": {
+      "name": "Konkan (कोकण)",
+      "short_name": "Konkan",
+      "districts": ["Ratnagiri", "Sindhudurg", "Raigad", "Palghar", "Thane"],
+      "sau": "Dr. BSKKV Dapoli (Balasaheb Sawant Konkan Krishi Vidyapeeth)",
+      "default_soil_texture": "sandy_loam",
+      "soil_description": "Lateritic & coastal sandy loam soils — naturally acidic with rapid drainage",
+      "typical_ph": [5.2, 6.3],
+      "typical_rainfall_mm": [2500, 3500],
+      "default_water_option": "High / Assured Tube Well / River (~1000 mm)",
+      "default_temp_c": 28.0,
+      "key_crop_ids": ["rice", "finger_millet", "mango", "banana", "brinjal", "okra", "chilli", "black_gram"],
+      "regional_notes": "Very high monsoon rainfall (>2,500 mm) and acidic lateritic soil. Paddy (rice), ragi (nachni), and Alphonso mango dominate; agricultural lime often helps acidic uplands.",
+      "verified": false
+    }
+  }
+}

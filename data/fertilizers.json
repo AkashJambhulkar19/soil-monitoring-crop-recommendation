@@ -1,0 +1,107 @@
+{
+  "_disclaimer": "Advisory only. Confirm with your local KVK / soil testing lab.",
+  "soil_supply_efficiency_factors": {
+    "N": 1.0,
+    "P": 1.0,
+    "K": 1.0,
+    "_note": "Configurable simplification representing soil nutrient availability factor under Indian field conditions."
+  },
+  "fertilizers": [
+    {
+      "id": "urea",
+      "name": "Urea",
+      "hindi_name": "यूरिया",
+      "marathi_name": "युरिया",
+      "nutrient_fractions": {
+        "N": 0.46,
+        "P2O5": 0.0,
+        "K2O": 0.0
+      },
+      "typical_bag_weight_kg": 45,
+      "source": "Fertilizer (Control) Order 1985 (FCO), Govt of India (Placeholder - verify with local KVK)",
+      "verified": false
+    },
+    {
+      "id": "dap",
+      "name": "Di-Ammonium Phosphate (DAP)",
+      "hindi_name": "डीएपी (डाय-अमोनियम फॉस्फेट)",
+      "marathi_name": "डीएपी (डाय-अमोनियम फॉस्फेट)",
+      "nutrient_fractions": {
+        "N": 0.18,
+        "P2O5": 0.46,
+        "K2O": 0.0
+      },
+      "typical_bag_weight_kg": 50,
+      "source": "Fertilizer (Control) Order 1985 (FCO), Govt of India (Placeholder - verify with local KVK)",
+      "verified": false
+    },
+    {
+      "id": "ssp",
+      "name": "Single Super Phosphate (SSP)",
+      "hindi_name": "एसएसपी (सिंगल सुपर फॉस्फेट)",
+      "marathi_name": "एसएसपी (सिंगल सुपर फॉस्फेट)",
+      "nutrient_fractions": {
+        "N": 0.0,
+        "P2O5": 0.16,
+        "K2O": 0.0
+      },
+      "typical_bag_weight_kg": 50,
+      "source": "Fertilizer (Control) Order 1985 (FCO), Govt of India (Placeholder - verify with local KVK)",
+      "verified": false
+    },
+    {
+      "id": "mop",
+      "name": "Muriate of Potash (MOP / Potassium Chloride)",
+      "hindi_name": "एमओपी (पोटाश)",
+      "marathi_name": "एमओपी (पोटॅश)",
+      "nutrient_fractions": {
+        "N": 0.0,
+        "P2O5": 0.0,
+        "K2O": 0.60
+      },
+      "typical_bag_weight_kg": 50,
+      "source": "Fertilizer (Control) Order 1985 (FCO), Govt of India (Placeholder - verify with local KVK)",
+      "verified": false
+    }
+  ],
+  "soil_amendments": [
+    {
+      "id": "agricultural_lime",
+      "name": "Agricultural Lime (Calcium Carbonate)",
+      "hindi_name": "कृषि चूना (लाइम)",
+      "marathi_name": "कृषी चुना",
+      "target_condition": "acidic_soil",
+      "applies_when_ph_below": 6.0,
+      "typical_rate_kg_per_ha_per_ph_point": 1000,
+      "timing_rule": "Apply 4 to 6 weeks before sowing and incorporate thoroughly into moist soil.",
+      "source": "ICAR Soil Chemistry Guidelines for Acid Soils (Placeholder - verify with local KVK)",
+      "verified": false
+    },
+    {
+      "id": "gypsum",
+      "name": "Agricultural Gypsum (Calcium Sulfate Dihydrate)",
+      "hindi_name": "कृषि जिप्सम",
+      "marathi_name": "कृषी जिप्सम",
+      "target_condition": "sodic_soil",
+      "important_rule": "Gypsum is strictly for sodic / alkali soils (ESP > 15%). Never recommend it as a general pH reducer.",
+      "applies_when_esp_above": 15.0,
+      "applies_when_ph_above": 8.5,
+      "typical_rate_kg_per_ha": 2500,
+      "timing_rule": "Apply 3 to 4 weeks before sowing followed by ponding/leaching with good quality irrigation water.",
+      "source": "CSSRI Karnal Guidelines for Sodic Soil Reclamation (Placeholder - verify with local KVK)",
+      "verified": false
+    },
+    {
+      "id": "elemental_sulphur",
+      "name": "Elemental Sulphur / Organic Matter (FYM)",
+      "hindi_name": "सल्फर एवं गोबर की खाद (FYM)",
+      "marathi_name": "सल्फर आणि शेणखत (FYM)",
+      "target_condition": "calcareous_alkaline_soil",
+      "applies_when_ph_above": 7.8,
+      "typical_rate_kg_per_ha": 300,
+      "timing_rule": "Apply 4 weeks prior to planting along with 5-10 tonnes/ha Farm Yard Manure (FYM).",
+      "source": "ICAR-IISS Bhopal Soil Management Protocols (Placeholder - verify with local KVK)",
+      "verified": false
+    }
+  ]
+}

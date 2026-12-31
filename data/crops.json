@@ -1,0 +1,3757 @@
+{
+  "_disclaimer": "Advisory only. Confirm with your local KVK / soil testing lab.",
+  "_source_note": "KrishiMitra AI Indian Crop Knowledge Base (30 crops) - compiled for precision agricultural prototyping and preliminary screening.",
+  "total_crops": 30,
+  "crops": [
+    {
+      "id": "rice",
+      "name": "Rice (Paddy)",
+      "hindi_name": "धान / चावल",
+      "marathi_name": "भात / तांदूळ",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "ICAR-NRRI Cuttack Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          80,
+          120
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          60
+        ],
+        "temperature_c": [
+          20.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          450,
+          700
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 50,
+        "k2o": 50
+      },
+      "seasonal_water_requirement_mm": [
+        450,
+        700
+      ],
+      "preferred_soil_drainage": "Clay loam to loam; puddled fields for transplanted lowland systems",
+      "duration": "90–150 days (variety/system dependent)",
+      "practical_suggestions": "Maintain level fields and reliable water; consider AWD where suitable; use locally recommended varieties; split nitrogen and monitor blast, bacterial leaf blight and planthoppers.",
+      "important_caveats": "Nutrient rate varies strongly by state, variety, yield target and transplanted/direct-seeded system.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "1/3 Nitrogen, full Phosphorus and half Potash at transplanting."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 25,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Tillering",
+          "description": "1/3 Nitrogen top dress at active tillering."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 50,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Panicle Initiation",
+          "description": "Remaining 1/3 Nitrogen and remaining half Potash at panicle initiation."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "seedling_nursery",
+          "name": "Seedling & Nursery",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 50,
+          "kc_factor": 0.5
+        },
+        {
+          "stage_id": "transplanting_tillering",
+          "name": "Transplanting & Tillering",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 60,
+          "kc_factor": 1.05
+        },
+        {
+          "stage_id": "panicle_flowering",
+          "name": "Panicle Initiation & Flowering",
+          "start_day": 61,
+          "end_day": 95,
+          "soil_moisture_min_pct": 65,
+          "kc_factor": 1.2,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "ripening",
+          "name": "Grain Ripening",
+          "start_day": 96,
+          "end_day": 125,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.7
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "rice_blast",
+          "name": "Rice Blast",
+          "temp_c_range": [
+            20.0,
+            28.0
+          ],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 48,
+          "warning": "High humidity and moderate temps promote Rice Blast. Avoid excess Nitrogen application."
+        }
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "hindi_name": "गेहूं",
+      "marathi_name": "गहू",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "ICAR-IIWBR Karnal Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          30,
+          60
+        ],
+        "temperature_c": [
+          15.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          450,
+          650
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 120,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "seasonal_water_requirement_mm": [
+        450,
+        650
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "110–150 days",
+      "practical_suggestions": "Sow at the locally recommended time; irrigate at critical stages such as crown-root initiation; avoid waterlogging; monitor rusts and weeds.",
+      "important_caveats": "Adjust NPK using soil test and irrigation regime.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 50,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "Half of Nitrogen and full Phosphorus & Potash at sowing."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 21,
+          "n_percent": 25,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Crown Root Initiation (CRI)",
+          "description": "First top dressing with Urea at first irrigation."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 45,
+          "n_percent": 25,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Tillering to Jointing",
+          "description": "Second top dressing with Urea before jointing stage."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "sowing_germination",
+          "name": "Sowing & Germination",
+          "start_day": 0,
+          "end_day": 15,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "cri",
+          "name": "Crown Root Initiation (CRI)",
+          "start_day": 16,
+          "end_day": 30,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.7,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "tillering",
+          "name": "Tillering & Jointing",
+          "start_day": 31,
+          "end_day": 60,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.9
+        },
+        {
+          "stage_id": "flowering_milking",
+          "name": "Flowering & Milking",
+          "start_day": 61,
+          "end_day": 95,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "grain_filling_maturity",
+          "name": "Grain Filling & Maturity",
+          "start_day": 96,
+          "end_day": 130,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "wheat_rust",
+          "name": "Yellow / Brown Rust",
+          "temp_c_range": [
+            10.0,
+            20.0
+          ],
+          "humidity_min_pct": 80,
+          "consecutive_hours": 36,
+          "warning": "Cool temperatures and high humidity favor Stripe/Brown Rust. Inspect lower leaves."
+        }
+      ]
+    },
+    {
+      "id": "maize",
+      "name": "Maize (Corn)",
+      "hindi_name": "मक्का",
+      "marathi_name": "मका",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "ICAR-IIMR Ludhiana Guidelines (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "zaid"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          30,
+          60
+        ],
+        "temperature_c": [
+          18.0,
+          32.0
+        ],
+        "rainfall_mm": [
+          500,
+          800
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 120,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "seasonal_water_requirement_mm": [
+        500,
+        800
+      ],
+      "preferred_soil_drainage": "Well-drained sandy loam to clay loam",
+      "duration": "90–120 days",
+      "practical_suggestions": "Ensure drainage; avoid moisture stress around tasseling, silking and grain filling; use balanced split nitrogen; monitor fall armyworm.",
+      "important_caveats": "Rates differ for grain, fodder and hybrid systems.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "1/3 Nitrogen, full Phosphorus and Potash at sowing."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Knee-High Stage",
+          "description": "1/3 Nitrogen at knee-high stage."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 55,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Tasseling & Silking",
+          "description": "1/3 Nitrogen before tasseling."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "seedling",
+          "name": "Emergence & Seedling",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "knee_high",
+          "name": "Knee-High Vegetative",
+          "start_day": 21,
+          "end_day": 45,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.8
+        },
+        {
+          "stage_id": "tasseling_silking",
+          "name": "Tasseling & Silking",
+          "start_day": 46,
+          "end_day": 75,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "grain_maturation",
+          "name": "Dough & Maturity",
+          "start_day": 76,
+          "end_day": 105,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "maize_leaf_blight",
+          "name": "Turcicum Leaf Blight",
+          "temp_c_range": [
+            22.0,
+            30.0
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 36,
+          "warning": "Warm wet weather triggers leaf blight. Check lower leaves for spindle-shaped lesions."
+        }
+      ]
+    },
+    {
+      "id": "sorghum",
+      "name": "Sorghum (Jowar)",
+      "hindi_name": "ज्वार",
+      "marathi_name": "ज्वारी",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          40,
+          80
+        ],
+        "p_kg_ha": [
+          20,
+          40
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          450,
+          650
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 60,
+        "p2o5": 30,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        450,
+        650
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam; tolerates drier soils",
+      "duration": "100–130 days",
+      "practical_suggestions": "Use locally adapted drought-tolerant varieties; conserve soil moisture; timely weed control; monitor shoot fly and grain mold.",
+      "important_caveats": "Rabi sorghum management differs from kharif.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "sorghum_foliar_blight",
+          "name": "Sorghum (Jowar) Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Sorghum (Jowar)."
+        }
+      ]
+    },
+    {
+      "id": "pearl_millet",
+      "name": "Pearl Millet (Bajra)",
+      "hindi_name": "बाजरा",
+      "marathi_name": "बाजरी",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          40,
+          80
+        ],
+        "p_kg_ha": [
+          20,
+          40
+        ],
+        "k_kg_ha": [
+          0,
+          30
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          350,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 60,
+        "p2o5": 30,
+        "k2o": 15
+      },
+      "seasonal_water_requirement_mm": [
+        350,
+        500
+      ],
+      "preferred_soil_drainage": "Sandy loam to loam; well drained",
+      "duration": "75–100 days",
+      "practical_suggestions": "Prefer drought-tolerant hybrids/varieties; sow with onset of monsoon; avoid excess nitrogen in low-rainfall settings; monitor downy mildew.",
+      "important_caveats": "Fertilizer needs depend on rainfall and soil fertility.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "pearl_millet_foliar_blight",
+          "name": "Pearl Millet (Bajra) Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Pearl Millet (Bajra)."
+        }
+      ]
+    },
+    {
+      "id": "finger_millet",
+      "name": "Finger Millet (Ragi)",
+      "hindi_name": "रागी / मडुआ",
+      "marathi_name": "नाचणी / रागी",
+      "crop_group": "Cereal",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          40,
+          60
+        ],
+        "p_kg_ha": [
+          20,
+          40
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          20.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          400,
+          600
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 50,
+        "p2o5": 30,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        400,
+        600
+      ],
+      "preferred_soil_drainage": "Red loam, lateritic and well-drained soils",
+      "duration": "100–120 days",
+      "practical_suggestions": "Use quality seed and recommended spacing; maintain early weed control; avoid prolonged waterlogging; consider locally recommended organic inputs.",
+      "important_caveats": "Transplanted and direct-sown systems differ.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "finger_millet_foliar_blight",
+          "name": "Finger Millet (Ragi) Foliar Blight",
+          "temp_c_range": [
+            20,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Finger Millet (Ragi)."
+        }
+      ]
+    },
+    {
+      "id": "chickpea",
+      "name": "Chickpea (Chana)",
+      "hindi_name": "चना",
+      "marathi_name": "हरभरा / चना",
+      "crop_group": "Pulse",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          20,
+          30
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          18.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          300,
+          450
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 25,
+        "p2o5": 50,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        450
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam; avoid saline/waterlogged soils",
+      "duration": "100–120 days",
+      "practical_suggestions": "Avoid excess irrigation; protect flowering and pod formation from stress; use Rhizobium/PSB inoculants where recommended; monitor wilt and pod borer.",
+      "important_caveats": "Pulse crops fix atmospheric N; starter N is generally modest.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "chickpea_foliar_blight",
+          "name": "Chickpea (Chana) Foliar Blight",
+          "temp_c_range": [
+            18,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Chickpea (Chana)."
+        }
+      ]
+    },
+    {
+      "id": "pigeon_pea",
+      "name": "Pigeon Pea (Tur / Arhar)",
+      "hindi_name": "अरहर / तुअर",
+      "marathi_name": "तूर",
+      "crop_group": "Pulse",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          20,
+          30
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          20.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          600,
+          1000
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 25,
+        "p2o5": 50,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        600,
+        1000
+      ],
+      "preferred_soil_drainage": "Well-drained medium to deep soils",
+      "duration": "150–240 days",
+      "practical_suggestions": "Select duration suited to rainfall and region; ensure drainage; maintain recommended plant population; monitor wilt, sterility mosaic and pod borer.",
+      "important_caveats": "Long-duration crop; water range varies with duration and climate.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "pigeon_pea_foliar_blight",
+          "name": "Pigeon Pea (Tur / Arhar) Foliar Blight",
+          "temp_c_range": [
+            20,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Pigeon Pea (Tur / Arhar)."
+        }
+      ]
+    },
+    {
+      "id": "green_gram",
+      "name": "Green Gram (Moong)",
+      "hindi_name": "मूंग",
+      "marathi_name": "मूग",
+      "crop_group": "Pulse",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "zaid",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          15,
+          25
+        ],
+        "p_kg_ha": [
+          30,
+          40
+        ],
+        "k_kg_ha": [
+          20,
+          30
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          300,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 20,
+        "p2o5": 35,
+        "k2o": 25
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        500
+      ],
+      "preferred_soil_drainage": "Well-drained sandy loam to loam",
+      "duration": "60–75 days",
+      "practical_suggestions": "Use healthy seed and suitable Rhizobium inoculation; avoid waterlogging; timely harvest; monitor yellow mosaic virus and whitefly.",
+      "important_caveats": "Short-duration varieties and seasons differ.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "green_gram_foliar_blight",
+          "name": "Green Gram (Moong) Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Green Gram (Moong)."
+        }
+      ]
+    },
+    {
+      "id": "black_gram",
+      "name": "Black Gram (Urad)",
+      "hindi_name": "उड़द",
+      "marathi_name": "उडीद",
+      "crop_group": "Pulse",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          15,
+          25
+        ],
+        "p_kg_ha": [
+          30,
+          40
+        ],
+        "k_kg_ha": [
+          20,
+          30
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          300,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 20,
+        "p2o5": 35,
+        "k2o": 25
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        500
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "70–90 days",
+      "practical_suggestions": "Ensure drainage; use certified seed; monitor yellow mosaic virus, whitefly and leaf spots; avoid excess vegetative growth.",
+      "important_caveats": "Rates are indicative; local package of practices takes priority.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "black_gram_foliar_blight",
+          "name": "Black Gram (Urad) Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Black Gram (Urad)."
+        }
+      ]
+    },
+    {
+      "id": "lentil",
+      "name": "Lentil (Masoor)",
+      "hindi_name": "मसूर",
+      "marathi_name": "मसूर",
+      "crop_group": "Pulse",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          20,
+          30
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          15.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          300,
+          450
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 25,
+        "p2o5": 50,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        450
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "100–120 days",
+      "practical_suggestions": "Sow in cool season; avoid waterlogging; conserve residual soil moisture; monitor rust and wilt.",
+      "important_caveats": "Often grown on residual moisture; irrigation needs vary.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "lentil_foliar_blight",
+          "name": "Lentil (Masoor) Foliar Blight",
+          "temp_c_range": [
+            15,
+            25
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Lentil (Masoor)."
+        }
+      ]
+    },
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "hindi_name": "सोयाबीन",
+      "marathi_name": "सोयाबीन",
+      "crop_group": "Pulse/Oilseed",
+      "verified": false,
+      "source": "ICAR-IISR Indore Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          20,
+          30
+        ],
+        "p_kg_ha": [
+          40,
+          80
+        ],
+        "k_kg_ha": [
+          40,
+          60
+        ],
+        "temperature_c": [
+          20.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          450,
+          700
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 30,
+        "p2o5": 60,
+        "k2o": 40
+      },
+      "seasonal_water_requirement_mm": [
+        450,
+        700
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "90–120 days",
+      "practical_suggestions": "Use certified seed and recommended Bradyrhizobium inoculant; ensure drainage; avoid water stress at flowering/pod filling; monitor girdle beetle and yellow mosaic.",
+      "important_caveats": "N fixation reduces N need; use locally recommended starter N and soil-test-based P/K.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 100,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "Starter N (30 kg/ha) with full P and K at sowing. Rhizobium inoculation supplies subsequent N."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "germination_seedling",
+          "name": "Germination & Emergence",
+          "start_day": 0,
+          "end_day": 18,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.35
+        },
+        {
+          "stage_id": "vegetative_branching",
+          "name": "Vegetative Branching",
+          "start_day": 19,
+          "end_day": 40,
+          "soil_moisture_min_pct": 38,
+          "kc_factor": 0.7
+        },
+        {
+          "stage_id": "flowering_pod_initiation",
+          "name": "Flowering & Pod Initiation",
+          "start_day": 41,
+          "end_day": 70,
+          "soil_moisture_min_pct": 42,
+          "kc_factor": 1.1,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "pod_filling_maturity",
+          "name": "Pod Filling & Maturity",
+          "start_day": 71,
+          "end_day": 95,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.6
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "soybean_rust",
+          "name": "Soybean Asian Rust",
+          "temp_c_range": [
+            18.0,
+            26.0
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 36,
+          "warning": "Cloudy wet conditions promote soybean rust. Check undersides of mature leaves."
+        }
+      ]
+    },
+    {
+      "id": "groundnut",
+      "name": "Groundnut (Peanut)",
+      "hindi_name": "मूंगफली",
+      "marathi_name": "भुईमूग",
+      "crop_group": "Oilseed",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          20,
+          30
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          60
+        ],
+        "temperature_c": [
+          22.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          500,
+          700
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 25,
+        "p2o5": 50,
+        "k2o": 50
+      },
+      "seasonal_water_requirement_mm": [
+        500,
+        700
+      ],
+      "preferred_soil_drainage": "Loose, friable, well-drained sandy loam to loam",
+      "duration": "100–130 days",
+      "practical_suggestions": "Maintain friable soil for pegging and pod development; ensure calcium availability as locally advised; avoid waterlogging; monitor leaf spots and rust.",
+      "important_caveats": "Gypsum/calcium recommendation depends on soil test and production system.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "groundnut_foliar_blight",
+          "name": "Groundnut (Peanut) Foliar Blight",
+          "temp_c_range": [
+            22,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Groundnut (Peanut)."
+        }
+      ]
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard (Sarson / Rai)",
+      "hindi_name": "सरसों / राई",
+      "marathi_name": "मोहरी",
+      "crop_group": "Oilseed",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          60,
+          100
+        ],
+        "p_kg_ha": [
+          30,
+          50
+        ],
+        "k_kg_ha": [
+          20,
+          40
+        ],
+        "temperature_c": [
+          10.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          300,
+          450
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 80,
+        "p2o5": 40,
+        "k2o": 30
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        450
+      ],
+      "preferred_soil_drainage": "Well-drained loam to sandy loam",
+      "duration": "110–140 days",
+      "practical_suggestions": "Sow at recommended time; avoid moisture stress at flowering and pod filling; monitor aphids and Alternaria blight.",
+      "important_caveats": "Mustard group includes several species and varieties.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "mustard_foliar_blight",
+          "name": "Mustard (Sarson / Rai) Foliar Blight",
+          "temp_c_range": [
+            10,
+            25
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Mustard (Sarson / Rai)."
+        }
+      ]
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "hindi_name": "सूरजमुखी",
+      "marathi_name": "सूर्यफूल",
+      "crop_group": "Oilseed",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "zaid"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          60,
+          100
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          30,
+          60
+        ],
+        "temperature_c": [
+          20.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          600,
+          1000
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 80,
+        "p2o5": 50,
+        "k2o": 45
+      },
+      "seasonal_water_requirement_mm": [
+        600,
+        1000
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "90–110 days",
+      "practical_suggestions": "Avoid water stress at flowering and seed filling; maintain pollinator activity; monitor head rot and capitulum borer.",
+      "important_caveats": "Water range depends on season and evaporative demand.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "sunflower_foliar_blight",
+          "name": "Sunflower Foliar Blight",
+          "temp_c_range": [
+            20,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Sunflower."
+        }
+      ]
+    },
+    {
+      "id": "sesame",
+      "name": "Sesame (Til)",
+      "hindi_name": "तिल",
+      "marathi_name": "तीळ",
+      "crop_group": "Oilseed",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "summer",
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          30,
+          50
+        ],
+        "p_kg_ha": [
+          20,
+          40
+        ],
+        "k_kg_ha": [
+          20,
+          30
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          300,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 40,
+        "p2o5": 30,
+        "k2o": 25
+      },
+      "seasonal_water_requirement_mm": [
+        300,
+        500
+      ],
+      "preferred_soil_drainage": "Well-drained sandy loam to loam",
+      "duration": "80–100 days",
+      "practical_suggestions": "Avoid waterlogging; use timely sowing and weed control; maintain drainage; monitor phyllody and leaf webber.",
+      "important_caveats": "Sensitive to prolonged wet conditions.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "sesame_foliar_blight",
+          "name": "Sesame (Til) Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Sesame (Til)."
+        }
+      ]
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton (Kapas)",
+      "hindi_name": "कपास",
+      "marathi_name": "कापूस",
+      "crop_group": "Fibre crop",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          8.0
+        ],
+        "n_kg_ha": [
+          80,
+          150
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          60
+        ],
+        "temperature_c": [
+          21.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          700,
+          1300
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 115,
+        "p2o5": 50,
+        "k2o": 50
+      },
+      "seasonal_water_requirement_mm": [
+        700,
+        1300
+      ],
+      "preferred_soil_drainage": "Deep, well-drained black cotton soil or suitable loam",
+      "duration": "150–180 days",
+      "practical_suggestions": "Use regionally approved varieties; avoid excessive nitrogen; monitor sucking pests and bollworms; manage irrigation carefully during flowering and boll development.",
+      "important_caveats": "Nutrient and water demand vary by hybrid, soil depth and irrigation.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "cotton_foliar_blight",
+          "name": "Cotton (Kapas) Foliar Blight",
+          "temp_c_range": [
+            21,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Cotton (Kapas)."
+        }
+      ]
+    },
+    {
+      "id": "sugarcane",
+      "name": "Sugarcane",
+      "hindi_name": "गन्ना",
+      "marathi_name": "ऊस",
+      "crop_group": "Commercial crop",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "all_season"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          8.0
+        ],
+        "n_kg_ha": [
+          150,
+          250
+        ],
+        "p_kg_ha": [
+          60,
+          100
+        ],
+        "k_kg_ha": [
+          60,
+          120
+        ],
+        "temperature_c": [
+          25.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          1500,
+          2500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 200,
+        "p2o5": 80,
+        "k2o": 90
+      },
+      "seasonal_water_requirement_mm": [
+        1500,
+        2500
+      ],
+      "preferred_soil_drainage": "Deep, fertile, well-drained loam to clay loam",
+      "duration": "10–18 months",
+      "practical_suggestions": "Use healthy setts and recommended varieties; apply nutrients in splits; use trash mulching and efficient irrigation; maintain drainage and monitor borers/red rot.",
+      "important_caveats": "Long duration; rates should follow state-specific package and soil test.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "sugarcane_foliar_blight",
+          "name": "Sugarcane Foliar Blight",
+          "temp_c_range": [
+            25,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Sugarcane."
+        }
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "hindi_name": "टमाटर",
+      "marathi_name": "टोमॅटो",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "ICAR-IIVR Varanasi Vegetable Handbook (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "zaid",
+        "all_season"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          50,
+          80
+        ],
+        "k_kg_ha": [
+          50,
+          100
+        ],
+        "temperature_c": [
+          18.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          400,
+          800
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 60,
+        "k2o": 60
+      },
+      "seasonal_water_requirement_mm": [
+        400,
+        800
+      ],
+      "preferred_soil_drainage": "Well-drained sandy loam to loam, rich in organic matter",
+      "duration": "90–140 days",
+      "practical_suggestions": "Use healthy seedlings; stake indeterminate types; maintain uniform moisture; rotate crops; monitor early/late blight, bacterial wilt and fruit borer.",
+      "important_caveats": "Nutrient needs vary by open-field/protected cultivation and yield target.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 30,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "30% N, full P, and 50% K as basal dose at bed preparation."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 35,
+          "p_percent": 0,
+          "k_percent": 25,
+          "stage": "Vegetative & Flowering",
+          "description": "Top dress at first flowering."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 35,
+          "p_percent": 0,
+          "k_percent": 25,
+          "stage": "Fruit Development",
+          "description": "Final top dress during fruit expansion."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "nursery_transplant",
+          "name": "Transplanting & Establishment",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative_flowering",
+          "name": "Vegetative & Early Flowering",
+          "start_day": 21,
+          "end_day": 50,
+          "soil_moisture_min_pct": 42,
+          "kc_factor": 0.8
+        },
+        {
+          "stage_id": "fruit_setting_yield",
+          "name": "Fruit Setting & Expansion",
+          "start_day": 51,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "harvesting",
+          "name": "Ripening & Harvest Picking",
+          "start_day": 91,
+          "end_day": 130,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.8
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "tomato_early_blight",
+          "name": "Early Blight (Alternaria)",
+          "temp_c_range": [
+            24.0,
+            30.0
+          ],
+          "humidity_min_pct": 80,
+          "consecutive_hours": 24,
+          "warning": "Warm humid conditions favor Early Blight. Check for concentric ring target spots on leaves."
+        },
+        {
+          "disease_id": "tomato_late_blight",
+          "name": "Late Blight (Phytophthora)",
+          "temp_c_range": [
+            15.0,
+            22.0
+          ],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 36,
+          "warning": "Cool wet conditions favor destructive Late Blight. Ensure good drainage and spray preventive fungicide."
+        }
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "hindi_name": "आलू",
+      "marathi_name": "बटाटा",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "ICAR-CPRI Shimla Guidelines (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.0,
+          6.5
+        ],
+        "n_kg_ha": [
+          100,
+          180
+        ],
+        "p_kg_ha": [
+          60,
+          100
+        ],
+        "k_kg_ha": [
+          80,
+          150
+        ],
+        "temperature_c": [
+          15.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          500,
+          700
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 150,
+        "p2o5": 80,
+        "k2o": 100
+      },
+      "seasonal_water_requirement_mm": [
+        500,
+        700
+      ],
+      "preferred_soil_drainage": "Loose, well-drained sandy loam to loam",
+      "duration": "90–120 days",
+      "practical_suggestions": "Use certified seed tubers; earth up; maintain even moisture during tuber initiation and bulking; avoid excess N late; monitor late blight.",
+      "important_caveats": "Rates vary by cultivar, soil and seed/ware production.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 50,
+          "p_percent": 100,
+          "k_percent": 100,
+          "description": "50% Nitrogen, full P and K during furrow opening."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 50,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Earthing-Up",
+          "description": "Remaining 50% Nitrogen applied during earthing up."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "sprouting_emergence",
+          "name": "Sprouting & Emergence",
+          "start_day": 0,
+          "end_day": 20,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.4
+        },
+        {
+          "stage_id": "vegetative_stolon",
+          "name": "Vegetative & Stolon Formation",
+          "start_day": 21,
+          "end_day": 45,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.75
+        },
+        {
+          "stage_id": "tuber_bulking",
+          "name": "Tuber Initiation & Bulking",
+          "start_day": 46,
+          "end_day": 85,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity_skin_set",
+          "name": "Maturity & Dehaulming",
+          "start_day": 86,
+          "end_day": 105,
+          "soil_moisture_min_pct": 25,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "potato_late_blight",
+          "name": "Potato Late Blight",
+          "temp_c_range": [
+            12.0,
+            20.0
+          ],
+          "humidity_min_pct": 90,
+          "consecutive_hours": 36,
+          "warning": "Critical Late Blight warning! High humidity with cool nights. Immediate preventive spray advised."
+        }
+      ]
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "hindi_name": "प्याज़",
+      "marathi_name": "कांदा",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "late_kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          80,
+          120
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          80
+        ],
+        "temperature_c": [
+          13.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          350,
+          550
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 50,
+        "k2o": 60
+      },
+      "seasonal_water_requirement_mm": [
+        350,
+        550
+      ],
+      "preferred_soil_drainage": "Well-drained loam to sandy loam",
+      "duration": "100–150 days",
+      "practical_suggestions": "Maintain uniform moisture during bulb development; reduce irrigation near maturity; cure bulbs properly; monitor thrips and purple blotch.",
+      "important_caveats": "Season and storage type strongly affect management.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "onion_foliar_blight",
+          "name": "Onion Foliar Blight",
+          "temp_c_range": [
+            13,
+            25
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Onion."
+        }
+      ]
+    },
+    {
+      "id": "brinjal",
+      "name": "Brinjal (Eggplant)",
+      "hindi_name": "बैंगन",
+      "marathi_name": "वांगी",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "zaid",
+        "all_season"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          50,
+          75
+        ],
+        "k_kg_ha": [
+          50,
+          75
+        ],
+        "temperature_c": [
+          22.0,
+          32.0
+        ],
+        "rainfall_mm": [
+          500,
+          700
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 125,
+        "p2o5": 62,
+        "k2o": 62
+      },
+      "seasonal_water_requirement_mm": [
+        500,
+        700
+      ],
+      "preferred_soil_drainage": "Well-drained fertile loam",
+      "duration": "120–180 days",
+      "practical_suggestions": "Use healthy seedlings; rotate crops; remove infested shoots/fruits; monitor shoot and fruit borer; avoid waterlogging.",
+      "important_caveats": "Long harvest period; nutrient schedule may be split.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "brinjal_foliar_blight",
+          "name": "Brinjal (Eggplant) Foliar Blight",
+          "temp_c_range": [
+            22,
+            32
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Brinjal (Eggplant)."
+        }
+      ]
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "hindi_name": "पत्ता गोभी",
+      "marathi_name": "कोबी",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          50,
+          80
+        ],
+        "k_kg_ha": [
+          50,
+          100
+        ],
+        "temperature_c": [
+          15.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          350,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 125,
+        "p2o5": 65,
+        "k2o": 75
+      },
+      "seasonal_water_requirement_mm": [
+        350,
+        500
+      ],
+      "preferred_soil_drainage": "Well-drained fertile loam",
+      "duration": "90–120 days",
+      "practical_suggestions": "Choose season-appropriate varieties; maintain moisture during head formation; monitor diamondback moth and black rot.",
+      "important_caveats": "Rates depend on variety and head size target.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "cabbage_foliar_blight",
+          "name": "Cabbage Foliar Blight",
+          "temp_c_range": [
+            15,
+            25
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Cabbage."
+        }
+      ]
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "hindi_name": "फूल गोभी",
+      "marathi_name": "फ्लॉवर",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "rabi",
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          50,
+          80
+        ],
+        "k_kg_ha": [
+          50,
+          100
+        ],
+        "temperature_c": [
+          15.0,
+          25.0
+        ],
+        "rainfall_mm": [
+          350,
+          500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 125,
+        "p2o5": 65,
+        "k2o": 75
+      },
+      "seasonal_water_requirement_mm": [
+        350,
+        500
+      ],
+      "preferred_soil_drainage": "Well-drained fertile loam",
+      "duration": "90–120 days",
+      "practical_suggestions": "Select variety by maturity group and local temperature; maintain steady moisture; monitor curd quality, black rot and borers.",
+      "important_caveats": "Temperature-sensitive; variety selection is critical.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "cauliflower_foliar_blight",
+          "name": "Cauliflower Foliar Blight",
+          "temp_c_range": [
+            15,
+            25
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Cauliflower."
+        }
+      ]
+    },
+    {
+      "id": "okra",
+      "name": "Okra (Bhindi)",
+      "hindi_name": "भिंडी",
+      "marathi_name": "भेंडी",
+      "crop_group": "Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "zaid",
+        "summer"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          6.0,
+          7.5
+        ],
+        "n_kg_ha": [
+          80,
+          120
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          60
+        ],
+        "temperature_c": [
+          22.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          400,
+          600
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 100,
+        "p2o5": 50,
+        "k2o": 50
+      },
+      "seasonal_water_requirement_mm": [
+        400,
+        600
+      ],
+      "preferred_soil_drainage": "Well-drained sandy loam to loam",
+      "duration": "45–65 days to first picking",
+      "practical_suggestions": "Harvest tender pods frequently; maintain drainage; monitor yellow vein mosaic virus and fruit/shoot borers; use resistant varieties where available.",
+      "important_caveats": "Frequent picking and pest scouting are important.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "okra_foliar_blight",
+          "name": "Okra (Bhindi) Foliar Blight",
+          "temp_c_range": [
+            22,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Okra (Bhindi)."
+        }
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "hindi_name": "केला",
+      "marathi_name": "केळी",
+      "crop_group": "Fruit",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "all_season",
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          200,
+          300
+        ],
+        "p_kg_ha": [
+          50,
+          100
+        ],
+        "k_kg_ha": [
+          250,
+          400
+        ],
+        "temperature_c": [
+          20.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          1200,
+          2200
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 250,
+        "p2o5": 75,
+        "k2o": 325
+      },
+      "seasonal_water_requirement_mm": [
+        1200,
+        2200
+      ],
+      "preferred_soil_drainage": "Deep, fertile, well-drained loam",
+      "duration": "11–15 months",
+      "practical_suggestions": "Use healthy tissue-culture plants or suckers; provide drainage, mulch and drip irrigation; potassium is important; support bunches where needed.",
+      "important_caveats": "Per-hectare annual rates vary by cultivar, plant density and crop cycle.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "banana_foliar_blight",
+          "name": "Banana Foliar Blight",
+          "temp_c_range": [
+            20,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Banana."
+        }
+      ]
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "hindi_name": "आम",
+      "marathi_name": "आंबा",
+      "crop_group": "Fruit",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "all_season",
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          100,
+          200
+        ],
+        "p_kg_ha": [
+          50,
+          100
+        ],
+        "k_kg_ha": [
+          100,
+          200
+        ],
+        "temperature_c": [
+          24.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          750,
+          1200
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 150,
+        "p2o5": 75,
+        "k2o": 150
+      },
+      "seasonal_water_requirement_mm": [
+        750,
+        1200
+      ],
+      "preferred_soil_drainage": "Deep, well-drained loam to lateritic soils",
+      "duration": "Perennial; bearing from 3–5 years",
+      "practical_suggestions": "Select locally adapted varieties; avoid waterlogging; prune and maintain canopy; monitor hopper, powdery mildew and fruit fly.",
+      "important_caveats": "Fertilizer is often prescribed per tree by age/size, not a single per-ha rate.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "mango_foliar_blight",
+          "name": "Mango Foliar Blight",
+          "temp_c_range": [
+            24,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Mango."
+        }
+      ]
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric",
+      "hindi_name": "हल्दी",
+      "marathi_name": "हळद",
+      "crop_group": "Spice",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          60,
+          120
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          60,
+          120
+        ],
+        "temperature_c": [
+          20.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          1000,
+          1500
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 90,
+        "p2o5": 50,
+        "k2o": 90
+      },
+      "seasonal_water_requirement_mm": [
+        1000,
+        1500
+      ],
+      "preferred_soil_drainage": "Loose, fertile, well-drained loam rich in organic matter",
+      "duration": "7–9 months",
+      "practical_suggestions": "Use healthy disease-free rhizomes; mulch; maintain moisture but avoid standing water; rotate and monitor rhizome rot.",
+      "important_caveats": "Rates vary by variety, soil and organic manure use.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "turmeric_foliar_blight",
+          "name": "Turmeric Foliar Blight",
+          "temp_c_range": [
+            20,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Turmeric."
+        }
+      ]
+    },
+    {
+      "id": "chilli",
+      "name": "Chilli",
+      "hindi_name": "मिर्च",
+      "marathi_name": "मिरची",
+      "crop_group": "Spice/Vegetable",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "kharif",
+        "rabi",
+        "zaid",
+        "all_season"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.0
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          40,
+          80
+        ],
+        "temperature_c": [
+          20.0,
+          30.0
+        ],
+        "rainfall_mm": [
+          600,
+          900
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 125,
+        "p2o5": 50,
+        "k2o": 60
+      },
+      "seasonal_water_requirement_mm": [
+        600,
+        900
+      ],
+      "preferred_soil_drainage": "Well-drained loam to clay loam",
+      "duration": "120–180 days",
+      "practical_suggestions": "Use healthy seedlings; maintain drainage; monitor thrips, mites, leaf curl and fruit rot; harvest at appropriate maturity.",
+      "important_caveats": "Fresh and dry chilli systems have different nutrient and water needs.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "chilli_foliar_blight",
+          "name": "Chilli Foliar Blight",
+          "temp_c_range": [
+            20,
+            30
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Chilli."
+        }
+      ]
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate",
+      "hindi_name": "अनार",
+      "marathi_name": "डाळिंब",
+      "crop_group": "Fruit",
+      "verified": false,
+      "source": "KrishiMitra AI / ICAR Package of Practices (Placeholder, verify against ICAR / state agricultural university package of practices)",
+      "season": [
+        "all_season"
+      ],
+      "optimum_ranges": {
+        "ph": [
+          5.5,
+          7.5
+        ],
+        "n_kg_ha": [
+          100,
+          150
+        ],
+        "p_kg_ha": [
+          40,
+          60
+        ],
+        "k_kg_ha": [
+          100,
+          150
+        ],
+        "temperature_c": [
+          20.0,
+          35.0
+        ],
+        "rainfall_mm": [
+          600,
+          1000
+        ]
+      },
+      "standard_rdf_kg_ha": {
+        "n": 125,
+        "p2o5": 50,
+        "k2o": 125
+      },
+      "seasonal_water_requirement_mm": [
+        600,
+        1000
+      ],
+      "preferred_soil_drainage": "Well-drained light to medium soils; avoid waterlogging",
+      "duration": "Perennial; commercial bearing from 2–3 years",
+      "practical_suggestions": "Use drip irrigation and regulated water management; prune and sanitize; monitor bacterial blight and fruit cracking; use locally advised bahar treatment.",
+      "important_caveats": "Fertilizer rates vary by tree age, spacing, bahar and yield.",
+      "fertilizer_schedule": {
+        "basal": {
+          "days_after_sowing": 0,
+          "n_percent": 33.3,
+          "p_percent": 100,
+          "k_percent": 50,
+          "description": "Basal application at planting/sowing: 1/3 N, full P, and half K."
+        },
+        "first_top_dress": {
+          "days_after_sowing": 30,
+          "n_percent": 33.3,
+          "p_percent": 0,
+          "k_percent": 0,
+          "stage": "Active Vegetative",
+          "description": "First top dressing with Nitrogen during active vegetative growth."
+        },
+        "second_top_dress": {
+          "days_after_sowing": 60,
+          "n_percent": 33.4,
+          "p_percent": 0,
+          "k_percent": 50,
+          "stage": "Reproductive Initiation",
+          "description": "Second top dressing before flowering with remaining N and K."
+        }
+      },
+      "stages": [
+        {
+          "stage_id": "establishment",
+          "name": "Establishment & Seedling",
+          "start_day": 0,
+          "end_day": 25,
+          "soil_moisture_min_pct": 35,
+          "kc_factor": 0.45
+        },
+        {
+          "stage_id": "vegetative",
+          "name": "Vegetative & Canopy Development",
+          "start_day": 26,
+          "end_day": 60,
+          "soil_moisture_min_pct": 40,
+          "kc_factor": 0.85
+        },
+        {
+          "stage_id": "flowering",
+          "name": "Flowering & Fruit/Seed Set",
+          "start_day": 61,
+          "end_day": 90,
+          "soil_moisture_min_pct": 45,
+          "kc_factor": 1.15,
+          "critical_irrigation": true
+        },
+        {
+          "stage_id": "maturity",
+          "name": "Ripening & Maturity",
+          "start_day": 91,
+          "end_day": 120,
+          "soil_moisture_min_pct": 30,
+          "kc_factor": 0.65
+        }
+      ],
+      "disease_risk_rules": [
+        {
+          "disease_id": "pomegranate_foliar_blight",
+          "name": "Pomegranate Foliar Blight",
+          "temp_c_range": [
+            20,
+            35
+          ],
+          "humidity_min_pct": 85,
+          "consecutive_hours": 30,
+          "warning": "Warm humid weather favors foliar pathogens in Pomegranate."
+        }
+      ]
+    }
+  ]
+}
